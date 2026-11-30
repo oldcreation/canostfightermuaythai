@@ -716,26 +716,50 @@
             }
         }
 
-        .menu-content {
-            width: 90%;
-            max-width: 600px;
+      .menu-content {
+    width: 90%;
+    max-width: 600px;
 
-            padding: 40px;
+    max-height: 85dvh;
+    overflow-y: auto;
+    overflow-x: hidden;
 
-            text-align: center;
+    padding: 40px;
+    text-align: center;
+    border-radius: 25px;
 
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior: contain;
 
-            border-radius: 25px;
+    mask-image: linear-gradient(
+        to bottom,
+        transparent,
+        black 40px,
+        black calc(100% - 40px),
+        transparent
+    );
 
-            animation: menuEnter 0.5s ease;
-        }
+    -webkit-mask-image: linear-gradient(
+        to bottom,
+        transparent,
+        black 40px,
+        black calc(100% - 40px),
+        transparent
+    );
 
+    animation: menuEnter 0.5s ease;
+}
+
+.menu-content::-webkit-scrollbar {
+    display: none;
+}
         .menu-content h1 {
             margin: 0 0 15px;
             font-family: 'Caveat', cursive;
 
         }
-
+ 
         .menu-content p {
 
 
@@ -853,16 +877,16 @@
         }
 
         .gallery-title {
-            width: fit-content;
-            left: 50%;
-            right: auto;
-            bottom: 15px;
-            transform: translateX(-50%);
-            padding: 0 15px;
-            height: 38px;
-            background: rgba(0, 0, 0, 0.5);
-            border-radius: 100px;
-        }
+    width: fit-content;
+    left: 55px;
+    right: auto;
+    bottom: 18px;
+    transform: none;
+    padding: 0 15px;
+    height: 38px;
+    background: rgba(5, 10, 25, 0.8);
+    border-radius: 100px;
+}
 
         .gallery-overlay {
             position: fixed;
@@ -1384,7 +1408,7 @@
     z-index: 3;
 
     font-family: 'Nunito', sans-serif;
-    font-size: 40px;
+    font-size: 30px;
     font-weight: 900;
 
     color: var(--label-color, white);
@@ -1402,15 +1426,14 @@
 .gallery-label::before {
     content: "";
     position: absolute;
-    width: 65px;
-    height: 65px;
-    background: #000;
+    width: 30px;
+aspect-ratio: 1;
     border-radius: 50%;
     left: 50%;
     top: 50%;
-    transform: translate(-50%, calc(-50% + 1.5px));
+    transform: translate(-50%, calc(-50% + 1.25px));
     z-index: -1;
-    background: rgba(0, 0, 0, 0.5);
+    background: rgba(5, 10, 25, 1);
 }
     </style>
 
@@ -2420,24 +2443,55 @@
 
             <button class="tmbl" style="font-family: 'Nunito', sans-serif;"
                 onclick="window.location.href='https://www.instagram.com/canostfightermuaythai/';">
-                INSTAGRAM
+                Instagram
             </button>
+            <br>
+            <button class="tmbl" style="font-family: 'Nunito', sans-serif;"
+    onclick="window.location.href='https://www.tiktok.com/@cfm.banjarmasin?_r=1&_t=ZS-9BmFN5EeZkM'">
+    TikTok
+</button>
             <br>
             <button class="tmbl"style="font-family: 'Nunito', sans-serif;"
                 onclick="window.location.href='https://wa.me/6285751678089'">
-                WA ADMIN
+                WA Admin
             </button>
             <br>
             <button class="tmbl"style="font-family: 'Nunito', sans-serif;"
                 onclick="window.location.href='https://maps.app.goo.gl/crnW7Uye5poyooji6?g_st=ac'">
-                G MAPS
+                Google Map
             </button>
+            <br>
+            <button class="tmbl"style="font-family: 'Nunito', sans-serif;"
+                onclick="showPage('pengumuman')">Pengumuman</button>
+            </button>
+            
+
+
 
             <br>
             <br>
 
 
             <button onclick="showPage('home')">
+                KEMBALI
+            </button>
+        </div>
+    </section>
+    <section id="pengumuman" class="page">
+
+        <div class="menu-content">
+            <h1>Pengumuman 1</h1>
+            <p>info 1
+            </p>
+            <h1>Pengumuman 2</h1>
+            <p>info 2
+            </p>
+            <h1>Pengumuman 3</h1>
+            <p>info 3
+            </p>
+
+
+            <button onclick="showPage('lain')">
                 KEMBALI
             </button>
         </div>
