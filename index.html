@@ -186,21 +186,21 @@
             border-radius: 20px 20px 0 0;
 
             clip-path: polygon(
-    -150px -150px,
-    calc(100% + 150px) -150px,
-    calc(100% + 150px) calc(100% + 60px),
-    calc(100% + 2px) calc(100% + 60px),
-    calc(100% + 2px) 100%,
-    -2px 100%,
-    -2px calc(100% + 60px),
-    -150px calc(100% + 60px)
-);
+            -150px -150px,
+            calc(100% + 150px) -150px,
+            calc(100% + 150px) calc(100% + 60px),
+            calc(100% + 2px) calc(100% + 60px),
+            calc(100% + 2px) 100%,
+            -2px 100%,
+            -2px calc(100% + 60px),
+            -150px calc(100% + 60px)
+            );
 
             overflow: visible;
 
             z-index: 10;
         }
-        
+
 
         .character-bck {
             position: absolute;
@@ -656,12 +656,28 @@
             font-weight: bold;
         }
 
-        #loader.hide {
-            opacity: 0;
-            visibility: hidden;
-            transition: 0.5s ease;
-        }
+        #loader {
+    position: fixed;
+    inset: 0;
+    z-index: 99999;
+    background: #111;
+    filter: grayscale(1);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
 
+    opacity: 1;
+    visibility: visible;
+    transition: opacity 1s ease-in-out, visibility 0s linear 1s;
+}
+
+#loader.hide {
+    opacity: 0;
+    visibility: hidden;
+}
         #loadingDots {
             width: 250px;
             text-align: center;
@@ -840,6 +856,7 @@
             width: fit-content;
             left: 50%;
             right: auto;
+            bottom: 10px;
             transform: translateX(-50%);
             padding: 0 15px;
             height: 38px;
@@ -1356,6 +1373,29 @@
             width: 180px;
             padding: 12px 0;
             color: gray;
+        }
+        .gallery-label {
+            position: absolute;
+
+            left: 10px;
+            right: auto;
+            bottom: 0px;
+
+            z-index: 3;
+
+            font-family: 'Nunito', sans-serif;
+            font-size: 40px;
+            font-weight: 900;
+
+            color: var(--label-color, white);
+
+            text-shadow:
+            0 0 5px var(--label-color, white),
+            0 0 10px var(--label-color, white),
+            0 0 20px var(--label-color, white),
+            0 0 35px var(--label-color, white);
+
+            pointer-events: none;
         }
 
     </style>
@@ -2540,114 +2580,152 @@
                     tutupGaleri();
                 }
             });
-        const dataPrestasi = {
-            "PORPROV XI 2022": [{
-                foto: "img/PPXI/ray.webp",
-                judul: "EMAS",
-                namaPemenang: "RAY",
-                keterangan: "KELAS FIGHT 65 KG PUTRA"
-            },
-                {
-                    foto: "img/PPXI/akmal.webp",
-                    judul: "EMAS",
-                    namaPemenang: "AKMAL",
-                    keterangan: "KELAS FIGHT 80 KG PUTRA"
-                },
-                {
-                    foto: "img/PPXI/novi.webp",
-                    judul: "PERAK",
-                    namaPemenang: "NOVI",
-                    keterangan: "KELAS FIGHT 57 PUTRI"
-                }, {
-                    foto: "img/PPXI/rahma.webp",
-                    judul: "PERAK",
-                    namaPemenang: "RAHMA",
-                    keterangan: "KELAS FIGHT 60 KG PUTRI"
-                }, {
-                    foto: "img/PPXI/yadin.webp",
-                    judul: "PERAK",
-                    namaPemenang: "YADIN",
-                    keterangan: "KELAS FIGHT 80+ PUTRA"
-                },
-                {
-                    foto: "img/PPXI/neli.webp",
-                    judul: "PERAK",
-                    namaPemenang: "NELI",
-                    keterangan: "KELAS SENI WAIKRU PUTRI"
-                },
-                {
-                    foto: "img/PPXI/dayat.webp",
-                    judul: "PERAK",
-                    namaPemenang: "DAYAT",
-                    keterangan: "KELAS SENI WAIKRU PUTRA"
-                },
-                {
-                    foto: "img/PPXI/bahtiar.webp",
-                    judul: "PERUNGGU",
-                    namaPemenang: "BAHTIAR",
-                    keterangan: "KELAS FIGHT 45 PUTRA"
-                },
+       const dataPrestasi = {
+    "PORPROV XI 2022": [{
+        foto: "img/PPXI/ray.webp",
+        judul: "RAY",
+        namaPemenang: "EMAS",
+        keterangan: "KELAS FIGHT 65 KG PUTRA",
+        label: "①",
+        warna: "#FFD700"
+    },
+    {
+        foto: "img/PPXI/akmal.webp",
+        judul: "AKMAL",
+        namaPemenang: "EMAS",
+        keterangan: "KELAS FIGHT 80 KG PUTRA",
+        label: "①",
+        warna: "#FFD700"
+    },
+    {
+        foto: "img/PPXI/novi.webp",
+        judul: "NOVI",
+        namaPemenang: "PERAK",
+        keterangan: "KELAS FIGHT 57 PUTRI",
+        label: "②",
+        warna: "#C0C0C0"
+    }, {
+        foto: "img/PPXI/rahma.webp",
+        judul: "RAHMA",
+        namaPemenang: "PERAK",
+        keterangan: "KELAS FIGHT 60 KG PUTRI",
+        label: "②",
+        warna: "#C0C0C0"
+    }, {
+        foto: "img/PPXI/yadin.webp",
+        judul: "YADIN",
+        namaPemenang: "PERAK",
+        keterangan: "KELAS FIGHT 80+ PUTRA",
+        label: "②",
+        warna: "#C0C0C0"
+    },
+    {
+        foto: "img/PPXI/neli.webp",
+        judul: "NELI",
+        namaPemenang: "PERAK",
+        keterangan: "KELAS SENI WAIKRU PUTRI",
+        label: "②",
+        warna: "#C0C0C0"
+    },
+    {
+        foto: "img/PPXI/dayat.webp",
+        judul: "DAYAT",
+        namaPemenang: "PERAK",
+        keterangan: "KELAS SENI WAIKRU PUTRA",
+        label: "②",
+        warna: "#C0C0C0"
+    },
+    {
+        foto: "img/PPXI/bahtiar.webp",
+        judul: "BAHTIAR",
+        namaPemenang: "PERUNGGU",
+        keterangan: "KELAS FIGHT 45 PUTRA",
+        label: "③",
+        warna: "#CD7F32"
+    },
 
-                {
-                    foto: "img/PPXI/saddam.webp",
-                    judul: "PERUNGGU",
-                    namaPemenang: "SADAM",
-                    keterangan: "KELAS FIGHT 48 PUTRA"
-                },
-                {
-                    foto: "img/PPXI/nizar.webp",
-                    judul: "PERUNGGU",
-                    namaPemenang: "NIZAR",
-                    keterangan: "KELAS FIGHT 54 PUTRA"
-                },
-                {
-                    foto: "img/PPXI/bede.webp",
-                    judul: "PERUNGGU",
-                    namaPemenang: "BEDE",
-                    keterangan: "KELAS FIGHT 63,5 PUTRA"
-                }],
-            "PORPROV XII 2025": [{
-                foto: "img/PPXII/lutfi.webp",
-                judul: "EMAS",
-                namaPemenang: "LUTFI",
-                keterangan: "KELAS FIGHT 45 KG PUTRA"
-            }, {
-                foto: "img/PPXII/nadia.webp",
-                judul: "EMAS",
-                namaPemenang: "NADIA",
-                keterangan: "KELAS FIGHT 45 KG PUTRI"
-            }, {
-                foto: "img/PPXII/rahma.webp",
-                judul: "EMAS",
-                namaPemenang: "RAHMA",
-                keterangan: "KELAS FIGHT 60 KG PUTRI"
-            }, {
-                foto: "img/PPXII/aldi.webp",
-                judul: "EMAS",
-                namaPemenang: "ALDI",
-                keterangan: "KELAS FIGHT 67 KG PUTRA"
-            }, {
-                foto: "img/PPXII/lana.webp",
-                judul: "EMAS",
-                namaPemenang: "LANA",
-                keterangan: "KELAS FIGHT 71 KG PUTRA"
-            }, {
-                foto: "img/PPXII/akmal.webp",
-                judul: "EMAS",
-                namaPemenang: "AKMAL",
-                keterangan: "KELAS FIGHT 75 KG PUTRA"
-            }, {
-                foto: "img/PPXII/aksay.webp",
-                judul: "EMAS",
-                namaPemenang: "AKSAY",
-                keterangan: "KELAS FIGHT 81 KG PUTRA"
-            }, {
-                foto: "img/PPXII/sam.webp",
-                judul: "EMAS",
-                namaPemenang: "SAM",
-                keterangan: "KELAS FIGHT 91 KG PUTRA"
-            }]
-        };
+    {
+        foto: "img/PPXI/saddam.webp",
+        judul: "SADAM",
+        namaPemenang: "PERUNGGU",
+        keterangan: "KELAS FIGHT 48 PUTRA",
+        label: "③",
+        warna: "#CD7F32"
+    },
+    {
+        foto: "img/PPXI/nizar.webp",
+        judul: "NIZAR",
+        namaPemenang: "PERUNGGU",
+        keterangan: "KELAS FIGHT 54 PUTRA",
+        label: "③",
+        warna: "#CD7F32"
+    },
+    {
+        foto: "img/PPXI/bede.webp",
+        judul: "BEDE",
+        namaPemenang: "PERUNGGU",
+        keterangan: "KELAS FIGHT 63,5 PUTRA",
+        label: "③",
+        warna: "#CD7F32"
+    }],
+    "PORPROV XII 2025": [{
+        foto: "img/PPXII/lutfi.webp",
+        judul: "LUTFI",
+        namaPemenang: "EMAS",
+        keterangan: "KELAS FIGHT 45 KG PUTRA",
+        label: "①",
+        warna: "#FFD700"
+    }, {
+        foto: "img/PPXII/nadia.webp",
+        judul: "NADIA",
+        namaPemenang: "EMAS",
+        keterangan: "KELAS FIGHT 45 KG PUTRI",
+        label: "①",
+        warna: "#FFD700"
+    }, {
+        foto: "img/PPXII/rahma.webp",
+        judul: "RAHMA",
+        namaPemenang: "EMAS",
+        keterangan: "KELAS FIGHT 60 KG PUTRI",
+        label: "①",
+        warna: "#FFD700"
+    }, {
+        foto: "img/PPXII/aldi.webp",
+        judul: "ALDI",
+        namaPemenang: "EMAS",
+        keterangan: "KELAS FIGHT 67 KG PUTRA",
+        label: "①",
+        warna: "#FFD700"
+    }, {
+        foto: "img/PPXII/lana.webp",
+        judul: "LANA",
+        namaPemenang: "EMAS",
+        keterangan: "KELAS FIGHT 71 KG PUTRA",
+        label: "①",
+        warna: "#FFD700"
+    }, {
+        foto: "img/PPXII/akmal.webp",
+        judul: "AKMAL",
+        namaPemenang: "EMAS",
+        keterangan: "KELAS FIGHT 75 KG PUTRA",
+        label: "①",
+        warna: "#FFD700"
+    }, {
+        foto: "img/PPXII/aksay.webp",
+        judul: "AKSAY",
+        namaPemenang: "EMAS",
+        keterangan: "KELAS FIGHT 81 KG PUTRA",
+        label: "①",
+        warna: "#FFD700"
+    }, {
+        foto: "img/PPXII/sam.webp",
+        judul: "SAM",
+        namaPemenang: "EMAS",
+        keterangan: "KELAS FIGHT 91 KG PUTRA",
+        label: "①",
+        warna: "#FFD700"
+    }]
+};
 
         const instagramPrestasi = {
             "PORPROV XI 2022": "https://www.baritopost.co.id/muaythai-banjarmasin-panen-medali-porprov-kalsel/",
@@ -2778,6 +2856,13 @@
                     <img src="${item.foto}">
                     </div>
                     <div class="gallery-title">${item.judul}</div>
+
+                    ${item.label ? `
+                    <div class="gallery-label"
+                    style="--label-color: ${item.warna || 'white'};">
+                    ${item.label}
+                    </div>
+                    `: ""}
                     </div>
                     `).join("");
 
@@ -3518,82 +3603,82 @@
 
 
 
-// PRELOAD SELURUH GAMBAR
-async function preloadSemuaGambar() {
+        // PRELOAD SELURUH GAMBAR
+        async function preloadSemuaGambar() {
 
-    const daftarGambar = new Set();
+            const daftarGambar = new Set();
 
-    // 1. Ambil seluruh gambar HTML
-    document.querySelectorAll("img[src]").forEach(img => {
-        daftarGambar.add(img.src);
-    });
-
-    // 2. Ambil gambar background CSS
-    document.querySelectorAll("*").forEach(element => {
-        const bg = getComputedStyle(element).backgroundImage;
-
-        if (bg && bg !== "none") {
-            const regex = /url\(["']?(.*?)["']?\)/g;
-            let hasil;
-
-            while ((hasil = regex.exec(bg)) !== null) {
-                daftarGambar.add(
-                    new URL(hasil[1], document.baseURI).href
-                );
-            }
-        }
-    });
-
-    // 3. Ambil gambar dari seluruh data prestasi dan store
-    [dataPrestasi, dataPrestasi2, dataPrestasi3].forEach(data => {
-        Object.values(data).forEach(items => {
-            items.forEach(item => {
-                if (item.foto) {
-                    daftarGambar.add(
-                        new URL(item.foto, document.baseURI).href
-                    );
-                }
+            // 1. Ambil seluruh gambar HTML
+            document.querySelectorAll("img[src]").forEach(img => {
+                daftarGambar.add(img.src);
             });
-        });
-    });
 
-    // 4. Tunggu seluruh gambar selesai dimuat dan decode
-    await Promise.all(
-        [...daftarGambar].map(src => {
-            return new Promise(resolve => {
+            // 2. Ambil gambar background CSS
+            document.querySelectorAll("*").forEach(element => {
+                const bg = getComputedStyle(element).backgroundImage;
 
-                const img = new Image();
+                if (bg && bg !== "none") {
+                    const regex = /url\(["']?(.*?)["']?\)/g;
+                    let hasil;
 
-                const selesai = async () => {
-                    if (img.decode && img.naturalWidth > 0) {
-                        await img.decode().catch(() => {});
+                    while ((hasil = regex.exec(bg)) !== null) {
+                        daftarGambar.add(
+                            new URL(hasil[1], document.baseURI).href
+                        );
                     }
-                    resolve();
-                };
-
-                img.onload = selesai;
-                img.onerror = resolve;
-                img.src = src;
-
-                if (img.complete) {
-                    selesai();
                 }
             });
-        })
-    );
-}
+
+            // 3. Ambil gambar dari seluruh data prestasi dan store
+            [dataPrestasi, dataPrestasi2, dataPrestasi3].forEach(data => {
+                Object.values(data).forEach(items => {
+                    items.forEach(item => {
+                        if (item.foto) {
+                            daftarGambar.add(
+                                new URL(item.foto, document.baseURI).href
+                            );
+                        }
+                    });
+                });
+            });
+
+            // 4. Tunggu seluruh gambar selesai dimuat dan decode
+            await Promise.all(
+                [...daftarGambar].map(src => {
+                    return new Promise(resolve => {
+
+                        const img = new Image();
+
+                        const selesai = async () => {
+                            if (img.decode && img.naturalWidth > 0) {
+                                await img.decode().catch(() => {});
+                            }
+                            resolve();
+                        };
+
+                        img.onload = selesai;
+                        img.onerror = resolve;
+                        img.src = src;
+
+                        if (img.complete) {
+                            selesai();
+                        }
+                    });
+                })
+            );
+        }
 
 
-// TUNGGU SEMUA GAMBAR SEBELUM LOADER HILANG
-window.addEventListener("load", async () => {
+        // TUNGGU SEMUA GAMBAR SEBELUM LOADER HILANG
+        window.addEventListener("load", async () => {
 
-    await preloadSemuaGambar();
+            await preloadSemuaGambar();
 
-    setTimeout(() => {
-        document.getElementById("loader").classList.add("hide");
-    }, 300);
+            setTimeout(() => {
+                document.getElementById("loader").classList.add("hide");
+            }, 300);
 
-});
+        });
 
 
         const clickSource = document.getElementById("clickSound");
