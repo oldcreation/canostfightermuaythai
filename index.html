@@ -2026,26 +2026,26 @@
 
 
 
-            <div class="character bg-ungu" data-name="nama lengkap" data-role="nama panggung/gelar"
-                data-description="deskripsi singkat"
-                data-hp="95" data-atk="85" data-def="90"
-                data-story="deskripsi panjang"
-                data-buttons='[{"name":"IG","link":"https://www.instagram.com/canostfightermuaythai/"}]'>
+            <div class="character bg-ungu" data-name="Aulya Fitri" data-role="Aulya Pikwin"
+                data-description="Senyumin aja."
+                data-hp="90" data-atk="90" data-def="90"
+                data-story="-"
+                data-buttons='[{"name":"IG","link":"https://www.instagram.com/_aulyafitrii/"}]'>
 
                 <div class="character-bck">
 
-                    <div class="character-bg" style="--bg-image:url('img/bibi.webp');">
+                    <div class="character-bg" style="--bg-image:url('img/laut.webp');">
                     </div>
 
                 </div>
                 <div class="character-image">
 
-                    <img src="img/wait0.webp">
+                    <img src="img/aulya.webp">
 
                 </div>
 
                 <div class="character-name">
-                    nama panggilan
+                    Aulya
                 </div>
 
             </div>
@@ -3507,21 +3507,80 @@
         const loadingAnimation = null;
 
 
-        window.addEventListener(
-            "load",
-            () => {
+// PRELOAD SELURUH GAMBAR
+async function preloadSemuaGambar() {
 
-                setTimeout(() => {
+    const daftarGambar = new Set();
 
-                    document
-                    .getElementById("loader")
-                    .classList
-                    .add("hide");
+    // 1. Ambil semua gambar dari atribut src
+    document.querySelectorAll("img[src]").forEach(img => {
+        daftarGambar.add(img.src);
+    });
 
-                }, 300);
+    // 2. Ambil gambar dari background CSS
+    document.querySelectorAll("*").forEach(element => {
+        const bg = getComputedStyle(element).backgroundImage;
 
+        if (bg && bg !== "none") {
+            const regex = /url\(["']?(.*?)["']?\)/g;
+            let hasil;
+
+            while ((hasil = regex.exec(bg)) !== null) {
+                daftarGambar.add(
+                    new URL(hasil[1], document.baseURI).href
+                );
             }
-        );
+        }
+    });
+
+    // 3. Ambil gambar dari data prestasi dan store
+    [dataPrestasi, dataPrestasi2, dataPrestasi3].forEach(data => {
+        Object.values(data).forEach(items => {
+            items.forEach(item => {
+                if (item.foto) {
+                    daftarGambar.add(
+                        new URL(item.foto, document.baseURI).href
+                    );
+                }
+            });
+        });
+    });
+
+    // 4. Tunggu seluruh gambar selesai dimuat
+    await Promise.all(
+        [...daftarGambar].map(src => {
+            return new Promise(resolve => {
+                const img = new Image();
+
+                img.onload = async () => {
+                    if (img.decode) {
+                        await img.decode().catch(() => {});
+                    }
+                    resolve();
+                };
+
+                img.onerror = resolve;
+                img.src = src;
+
+                if (img.complete) {
+                    resolve();
+                }
+            });
+        })
+    );
+}
+
+       
+window.addEventListener("load", async () => {
+
+    await preloadSemuaGambar();
+
+    setTimeout(() => {
+        document.getElementById("loader").classList.add("hide");
+    }, 300);
+
+});
+
 
         const clickSource = document.getElementById("clickSound");
 
