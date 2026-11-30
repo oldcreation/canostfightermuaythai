@@ -185,8 +185,16 @@
 
             border-radius: 20px 20px 0 0;
 
-            clip-path: inset(-150px -150px 0 -150px);
-
+            clip-path: polygon(
+    0 0,
+    100% 0,
+    100% 100%,
+    65% 100%,
+    65% 85%,
+    35% 85%,
+    35% 100%,
+    0 100%
+);
             overflow: visible;
 
             z-index: 10;
@@ -3507,17 +3515,18 @@
         const loadingAnimation = null;
 
 
+
 // PRELOAD SELURUH GAMBAR
 async function preloadSemuaGambar() {
 
     const daftarGambar = new Set();
 
-    // 1. Ambil semua gambar dari atribut src
+    // 1. Ambil seluruh gambar HTML
     document.querySelectorAll("img[src]").forEach(img => {
         daftarGambar.add(img.src);
     });
 
-    // 2. Ambil gambar dari background CSS
+    // 2. Ambil gambar background CSS
     document.querySelectorAll("*").forEach(element => {
         const bg = getComputedStyle(element).backgroundImage;
 
@@ -3533,7 +3542,7 @@ async function preloadSemuaGambar() {
         }
     });
 
-    // 3. Ambil gambar dari data prestasi dan store
+    // 3. Ambil gambar dari seluruh data prestasi dan store
     [dataPrestasi, dataPrestasi2, dataPrestasi3].forEach(data => {
         Object.values(data).forEach(items => {
             items.forEach(item => {
@@ -3546,31 +3555,34 @@ async function preloadSemuaGambar() {
         });
     });
 
-    // 4. Tunggu seluruh gambar selesai dimuat
+    // 4. Tunggu seluruh gambar selesai dimuat dan decode
     await Promise.all(
         [...daftarGambar].map(src => {
             return new Promise(resolve => {
+
                 const img = new Image();
 
-                img.onload = async () => {
-                    if (img.decode) {
+                const selesai = async () => {
+                    if (img.decode && img.naturalWidth > 0) {
                         await img.decode().catch(() => {});
                     }
                     resolve();
                 };
 
+                img.onload = selesai;
                 img.onerror = resolve;
                 img.src = src;
 
                 if (img.complete) {
-                    resolve();
+                    selesai();
                 }
             });
         })
     );
 }
 
-       
+
+// TUNGGU SEMUA GAMBAR SEBELUM LOADER HILANG
 window.addEventListener("load", async () => {
 
     await preloadSemuaGambar();
@@ -3593,16 +3605,12 @@ window.addEventListener("load", async () => {
             });
         }
 
-        // SIMPAN KARAKTER TERAKHIR
-        // SIMPAN KARAKTER TERAKHIR SELAMA HALAMAN MASIH TERBUKA
-
         let lastCharacters = {};
 
         function saveLastCharacter(page, index) {
             lastCharacters[page.id] = index;
         }
 
-        // AMBIL INDEX KARAKTER TERAKHIR
 
         function getLastCharacter(page) {
             if (lastCharacters[page.id] !== undefined) {
