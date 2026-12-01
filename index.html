@@ -2677,6 +2677,13 @@
                 label: "②",
                 warna: "#C0C0C0"
             }, {
+                foto: "img/PPXI/novi.webp",
+                judul: "NOVI",
+                namaPemenang: "PERAK",
+                keterangan: "KELAS FIGHT 57 KG PUTRI",
+                label: "②",
+                warna: "#C0C0C0"
+            }, {
                 foto: "img/PPXI/rohma.webp",
                 judul: "ROHMA",
                 namaPemenang: "PERAK",
@@ -2989,10 +2996,9 @@
         const data = ambilDataPrestasi(nomor);
         const el = ambilElemenPrestasi(nomor);
 
-        const urutan = Object.entries(data).sort(
-            (a, b) => b[1].length - a[1].length
-        );
-
+    const urutan = Object.entries(data).sort((a, b) =>
+    b[0].localeCompare(a[0], 'id', { sensitivity: 'base' })
+); 
         el.daftar.innerHTML = urutan.map(([nama, foto]) => `
             <div class="item-prestasi">
             <div class="prestasi-info"
@@ -3007,8 +3013,6 @@
             `: ""}
             </div>
             `).join("");
-
-
     }
 
     async function bukaPrestasi(nama, nomor) {
