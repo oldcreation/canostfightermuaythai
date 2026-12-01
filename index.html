@@ -2529,12 +2529,10 @@
 <audio id="clickSound" src="msc/click.mp3" preload="auto"></audio>
 <script>
     document.addEventListener('error', function(e) {
-    if (e.target.tagName === 'IMG') {
-        console.error("GAMBAR GAGAL:", e.target.src);
-        e.target.style.display = 'block';
-        e.target.alt = "Gambar gagal dimuat";
-    }
-}, true);
+        if (e.target.tagName === 'IMG') {
+            e.target.style.display = 'none';
+        }
+    }, true);
     const daftarTimer = {
         timer1: "1945-08-17T10:00:00",
         timer2: "2020-01-01T00:00:00",
