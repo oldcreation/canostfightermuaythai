@@ -657,27 +657,27 @@
         }
 
         #loader {
-    position: fixed;
-    inset: 0;
-    z-index: 99999;
-    background: #111;
-    filter: grayscale(1);
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    color: white;
-    font-size: 30px;
-    font-weight: bold;
+            position: fixed;
+            inset: 0;
+            z-index: 99999;
+            background: #111;
+            filter: grayscale(1);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            font-size: 30px;
+            font-weight: bold;
 
-    opacity: 1;
-    visibility: visible;
-    transition: opacity 1s ease-in-out, visibility 0s linear 1s;
-}
+            opacity: 1;
+            visibility: visible;
+            transition: opacity 1s ease-in-out, visibility 0s linear 1s;
+        }
 
-#loader.hide {
-    opacity: 0;
-    visibility: hidden;
-}
+        #loader.hide {
+            opacity: 0;
+            visibility: hidden;
+        }
         #loadingDots {
             width: 250px;
             text-align: center;
@@ -716,50 +716,50 @@
             }
         }
 
-      .menu-content {
-    width: 90%;
-    max-width: 600px;
+        .menu-content {
+            width: 90%;
+            max-width: 600px;
 
-    max-height: 85dvh;
-    overflow-y: auto;
-    overflow-x: hidden;
+            max-height: 85dvh;
+            overflow-y: auto;
+            overflow-x: hidden;
 
-    padding: 40px;
-    text-align: center;
-    border-radius: 25px;
+            padding: 40px;
+            text-align: center;
+            border-radius: 25px;
 
-    scrollbar-width: none;
-    -webkit-overflow-scrolling: touch;
-    overscroll-behavior: contain;
+            scrollbar-width: none;
+            -webkit-overflow-scrolling: touch;
+            overscroll-behavior: contain;
 
-    mask-image: linear-gradient(
-        to bottom,
-        transparent,
-        black 40px,
-        black calc(100% - 40px),
-        transparent
-    );
+            mask-image: linear-gradient(
+            to bottom,
+            transparent,
+            black 40px,
+            black calc(100% - 40px),
+            transparent
+            );
 
-    -webkit-mask-image: linear-gradient(
-        to bottom,
-        transparent,
-        black 40px,
-        black calc(100% - 40px),
-        transparent
-    );
+            -webkit-mask-image: linear-gradient(
+            to bottom,
+            transparent,
+            black 40px,
+            black calc(100% - 40px),
+            transparent
+            );
 
-    animation: menuEnter 0.5s ease;
-}
+            animation: menuEnter 0.5s ease;
+        }
 
-.menu-content::-webkit-scrollbar {
-    display: none;
-}
+        .menu-content::-webkit-scrollbar {
+            display: none;
+        }
         .menu-content h1 {
             margin: 0 0 15px;
             font-family: 'Caveat', cursive;
 
         }
- 
+
         .menu-content p {
 
 
@@ -877,16 +877,16 @@
         }
 
         .gallery-title {
-    width: fit-content;
-    left: 55px;
-    right: auto;
-    bottom: 18px;
-    transform: none;
-    padding: 0 15px;
-    height: 38px;
-    background: rgba(5, 10, 25, 0.8);
-    border-radius: 100px;
-}
+            width: fit-content;
+            left: 55px;
+            right: auto;
+            bottom: 18px;
+            transform: none;
+            padding: 0 15px;
+            height: 38px;
+            background: rgba(5, 10, 25, 0.8);
+            border-radius: 100px;
+        }
 
         .gallery-overlay {
             position: fixed;
@@ -1202,7 +1202,7 @@
             flex: 1;
             min-height: 0;
 
-            padding: 65px 0 45px;
+            padding: 65px 0 5px;
 
             display: flex;
             flex-direction: column;
@@ -1211,6 +1211,7 @@
             overflow-x: hidden;
 
             scrollbar-width: none;
+            
         }
 
         #fotoPrestasi::-webkit-scrollbar,
@@ -1398,43 +1399,43 @@
             padding: 12px 0;
             color: gray;
         }
-       .gallery-label {
-    position: absolute;
+        .gallery-label {
+            position: absolute;
 
-    left: 5px;
-    right: auto;
-    bottom: 5px;
+            left: 5px;
+            right: auto;
+            bottom: 5px;
 
-    z-index: 3;
+            z-index: 3;
 
-    font-family: 'Nunito', sans-serif;
-    font-size: 30px;
-    font-weight: 900;
+            font-family: 'Nunito', sans-serif;
+            font-size: 30px;
+            font-weight: 900;
 
-    color: var(--label-color, white);
-    pointer-events: none;
+            color: var(--label-color, white);
+            pointer-events: none;
 
-    display: flex;
-    align-items: center;
-    justify-content: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
 
-    width: 65px;
-    height: 65px;
-    background: transparent;
-}
+            width: 65px;
+            height: 65px;
+            background: transparent;
+        }
 
-.gallery-label::before {
-    content: "";
-    position: absolute;
-    width: 30px;
-aspect-ratio: 1;
-    border-radius: 50%;
-    left: 50%;
-    top: 50%;
-    transform: translate(-50%, calc(-50% + 1.25px));
-    z-index: -1;
-    background: rgba(5, 10, 25, 1);
-}
+        .gallery-label::before {
+            content: "";
+            position: absolute;
+            width: 30px;
+            aspect-ratio: 1;
+            border-radius: 50%;
+            left: 50%;
+            top: 50%;
+            transform: translate(-50%, calc(-50% + 1.25px));
+            z-index: -1;
+            background: rgba(5, 10, 25, 1);
+        }
     </style>
 
 </head>
@@ -2137,239 +2138,239 @@ aspect-ratio: 1;
 
             </div>
 
-<!--
+            <!--
 
-            <div class="character bg-ungu" data-name="nama lengkap" data-role="nama panggung/gelar"
-                data-description="deskripsi singkat"
-                data-hp="95" data-atk="85" data-def="90"
-                data-story="deskripsi panjang"
-                data-buttons='[{"name":"IG","link":"https://www.instagram.com/canostfightermuaythai/"}]'>
+                                    <div class="character bg-ungu" data-name="nama lengkap" data-role="nama panggung/gelar"
+                                        data-description="deskripsi singkat"
+                                        data-hp="95" data-atk="85" data-def="90"
+                                        data-story="deskripsi panjang"
+                                        data-buttons='[{"name":"IG","link":"https://www.instagram.com/canostfightermuaythai/"}]'>
 
-                <div class="character-bck">
+                                        <div class="character-bck">
 
-                    <div class="character-bg" style="--bg-image:url('img/bibi.webp');">
-                    </div>
+                                            <div class="character-bg" style="--bg-image:url('img/bibi.webp');">
+                                            </div>
 
-                </div>
-                <div class="character-image">
+                                        </div>
+                                        <div class="character-image">
 
-                    <img src="img/wait0.webp">
+                                            <img src="img/wait0.webp">
 
-                </div>
+                                        </div>
 
-                <div class="character-name">
-                    nama panggilan
-                </div>
+                                        <div class="character-name">
+                                            nama panggilan
+                                        </div>
 
-            </div>
-            <div class="character bg-ungu" data-name="nama lengkap" data-role="nama panggung/gelar"
-                data-description="deskripsi singkat"
-                data-hp="95" data-atk="85" data-def="90"
-                data-story="deskripsi panjang"
-                data-buttons='[{"name":"IG","link":"https://www.instagram.com/canostfightermuaythai/"}]'>
+                                    </div>
+                                    <div class="character bg-ungu" data-name="nama lengkap" data-role="nama panggung/gelar"
+                                        data-description="deskripsi singkat"
+                                        data-hp="95" data-atk="85" data-def="90"
+                                        data-story="deskripsi panjang"
+                                        data-buttons='[{"name":"IG","link":"https://www.instagram.com/canostfightermuaythai/"}]'>
 
-                <div class="character-bck">
+                                        <div class="character-bck">
 
-                    <div class="character-bg" style="--bg-image:url('img/bibi.webp');">
-                    </div>
+                                            <div class="character-bg" style="--bg-image:url('img/bibi.webp');">
+                                            </div>
 
-                </div>
-                <div class="character-image">
+                                        </div>
+                                        <div class="character-image">
 
-                    <img src="img/wait0.webp">
+                                            <img src="img/wait0.webp">
 
-                </div>
+                                        </div>
 
-                <div class="character-name">
-                    nama panggilan
-                </div>
+                                        <div class="character-name">
+                                            nama panggilan
+                                        </div>
 
-            </div>
-            <div class="character bg-orange" data-name="nama lengkap" data-role="nama panggung/gelar"
-                data-description="deskripsi singkat"
-                data-hp="95" data-atk="85" data-def="90"
-                data-story="deskripsi panjang"
-                data-buttons='[{"name":"IG","link":"https://www.instagram.com/canostfightermuaythai/"}]'>
+                                    </div>
+                                    <div class="character bg-orange" data-name="nama lengkap" data-role="nama panggung/gelar"
+                                        data-description="deskripsi singkat"
+                                        data-hp="95" data-atk="85" data-def="90"
+                                        data-story="deskripsi panjang"
+                                        data-buttons='[{"name":"IG","link":"https://www.instagram.com/canostfightermuaythai/"}]'>
 
-                <div class="character-bck">
+                                        <div class="character-bck">
 
-                    <div class="character-bg" style="--bg-image:url('img/bibi.webp');">
-                    </div>
+                                            <div class="character-bg" style="--bg-image:url('img/bibi.webp');">
+                                            </div>
 
-                </div>
-                <div class="character-image">
+                                        </div>
+                                        <div class="character-image">
 
-                    <img src="img/wait0.webp">
+                                            <img src="img/wait0.webp">
 
-                </div>
+                                        </div>
 
-                <div class="character-name">
-                    nama panggilan
-                </div>
+                                        <div class="character-name">
+                                            nama panggilan
+                                        </div>
 
-            </div>
-            <div class="character bg-orange" data-name="nama lengkap" data-role="nama panggung/gelar"
-                data-description="deskripsi singkat"
-                data-hp="95" data-atk="85" data-def="90"
-                data-story="deskripsi panjang"
-                data-buttons='[{"name":"IG","link":"https://www.instagram.com/canostfightermuaythai/"}]'>
+                                    </div>
+                                    <div class="character bg-orange" data-name="nama lengkap" data-role="nama panggung/gelar"
+                                        data-description="deskripsi singkat"
+                                        data-hp="95" data-atk="85" data-def="90"
+                                        data-story="deskripsi panjang"
+                                        data-buttons='[{"name":"IG","link":"https://www.instagram.com/canostfightermuaythai/"}]'>
 
-                <div class="character-bck">
+                                        <div class="character-bck">
 
-                    <div class="character-bg" style="--bg-image:url('img/bibi.webp');">
-                    </div>
+                                            <div class="character-bg" style="--bg-image:url('img/bibi.webp');">
+                                            </div>
 
-                </div>
-                <div class="character-image">
+                                        </div>
+                                        <div class="character-image">
 
-                    <img src="img/wait0.webp">
+                                            <img src="img/wait0.webp">
 
-                </div>
+                                        </div>
 
-                <div class="character-name">
-                    nama panggilan
-                </div>
+                                        <div class="character-name">
+                                            nama panggilan
+                                        </div>
 
-            </div>
-            <div class="character bg-orange" data-name="nama lengkap" data-role="nama panggung/gelar"
-                data-description="deskripsi singkat"
-                data-hp="95" data-atk="85" data-def="90"
-                data-story="deskripsi panjang"
-                data-buttons='[{"name":"IG","link":"https://www.instagram.com/canostfightermuaythai/"}]'>
+                                    </div>
+                                    <div class="character bg-orange" data-name="nama lengkap" data-role="nama panggung/gelar"
+                                        data-description="deskripsi singkat"
+                                        data-hp="95" data-atk="85" data-def="90"
+                                        data-story="deskripsi panjang"
+                                        data-buttons='[{"name":"IG","link":"https://www.instagram.com/canostfightermuaythai/"}]'>
 
-                <div class="character-bck">
+                                        <div class="character-bck">
 
-                    <div class="character-bg" style="--bg-image:url('img/bibi.webp');">
-                    </div>
+                                            <div class="character-bg" style="--bg-image:url('img/bibi.webp');">
+                                            </div>
 
-                </div>
-                <div class="character-image">
+                                        </div>
+                                        <div class="character-image">
 
-                    <img src="img/coba.webp">
+                                            <img src="img/coba.webp">
 
-                </div>
+                                        </div>
 
-                <div class="character-name">
-                    nama panggilan
-                </div>
+                                        <div class="character-name">
+                                            nama panggilan
+                                        </div>
 
-            </div>
-            <div class="character bg-biru" data-name="nama lengkap" data-role="nama panggung/gelar"
-                data-description="deskripsi singkat"
-                data-hp="95" data-atk="85" data-def="90"
-                data-story="deskripsi panjang"
-                data-buttons='[{"name":"IG","link":"https://www.instagram.com/canostfightermuaythai/"}]'>
+                                    </div>
+                                    <div class="character bg-biru" data-name="nama lengkap" data-role="nama panggung/gelar"
+                                        data-description="deskripsi singkat"
+                                        data-hp="95" data-atk="85" data-def="90"
+                                        data-story="deskripsi panjang"
+                                        data-buttons='[{"name":"IG","link":"https://www.instagram.com/canostfightermuaythai/"}]'>
 
-                <div class="character-bck">
+                                        <div class="character-bck">
 
-                    <div class="character-bg" style="--bg-image:url('img/bibi.webp');">
-                    </div>
+                                            <div class="character-bg" style="--bg-image:url('img/bibi.webp');">
+                                            </div>
 
-                </div>
-                <div class="character-image">
+                                        </div>
+                                        <div class="character-image">
 
-                    <img src="img/wait0.webp">
+                                            <img src="img/wait0.webp">
 
-                </div>
+                                        </div>
 
-                <div class="character-name">
-                    nama panggilan
-                </div>
+                                        <div class="character-name">
+                                            nama panggilan
+                                        </div>
 
-            </div>
-            <div class="character bg-biru" data-name="nama lengkap" data-role="nama panggung/gelar"
-                data-description="deskripsi singkat"
-                data-hp="95" data-atk="85" data-def="90"
-                data-story="deskripsi panjang"
-                data-buttons='[{"name":"IG","link":"https://www.instagram.com/canostfightermuaythai/"}]'>
+                                    </div>
+                                    <div class="character bg-biru" data-name="nama lengkap" data-role="nama panggung/gelar"
+                                        data-description="deskripsi singkat"
+                                        data-hp="95" data-atk="85" data-def="90"
+                                        data-story="deskripsi panjang"
+                                        data-buttons='[{"name":"IG","link":"https://www.instagram.com/canostfightermuaythai/"}]'>
 
-                <div class="character-bck">
+                                        <div class="character-bck">
 
-                    <div class="character-bg" style="--bg-image:url('img/bibi.webp');">
-                    </div>
+                                            <div class="character-bg" style="--bg-image:url('img/bibi.webp');">
+                                            </div>
 
-                </div>
-                <div class="character-image">
+                                        </div>
+                                        <div class="character-image">
 
-                    <img src="img/wait0.webp">
+                                            <img src="img/wait0.webp">
 
-                </div>
+                                        </div>
 
-                <div class="character-name">
-                    nama panggilan
-                </div>
+                                        <div class="character-name">
+                                            nama panggilan
+                                        </div>
 
-            </div>
-            <div class="character bg-biru" data-name="nama lengkap" data-role="nama panggung/gelar"
-                data-description="deskripsi singkat"
-                data-hp="95" data-atk="85" data-def="90"
-                data-story="deskripsi panjang"
-                data-buttons='[{"name":"IG","link":"https://www.instagram.com/canostfightermuaythai/"}]'>
+                                    </div>
+                                    <div class="character bg-biru" data-name="nama lengkap" data-role="nama panggung/gelar"
+                                        data-description="deskripsi singkat"
+                                        data-hp="95" data-atk="85" data-def="90"
+                                        data-story="deskripsi panjang"
+                                        data-buttons='[{"name":"IG","link":"https://www.instagram.com/canostfightermuaythai/"}]'>
 
-                <div class="character-bck">
+                                        <div class="character-bck">
 
-                    <div class="character-bg" style="--bg-image:url('img/bibi.webp');">
-                    </div>
+                                            <div class="character-bg" style="--bg-image:url('img/bibi.webp');">
+                                            </div>
 
-                </div>
-                <div class="character-image">
+                                        </div>
+                                        <div class="character-image">
 
-                    <img src="img/wait0.webp">
+                                            <img src="img/wait0.webp">
 
-                </div>
+                                        </div>
 
-                <div class="character-name">
-                    nama panggilan
-                </div>
+                                        <div class="character-name">
+                                            nama panggilan
+                                        </div>
 
-            </div>
-            <div class="character bg-putih" data-name="nama lengkap" data-role="nama panggung/gelar"
-                data-description="deskripsi singkat"
-                data-hp="95" data-atk="85" data-def="90"
-                data-story="deskripsi panjang"
-                data-buttons='[{"name":"IG","link":"https://www.instagram.com/canostfightermuaythai/"}]'>
+                                    </div>
+                                    <div class="character bg-putih" data-name="nama lengkap" data-role="nama panggung/gelar"
+                                        data-description="deskripsi singkat"
+                                        data-hp="95" data-atk="85" data-def="90"
+                                        data-story="deskripsi panjang"
+                                        data-buttons='[{"name":"IG","link":"https://www.instagram.com/canostfightermuaythai/"}]'>
 
-                <div class="character-bck">
+                                        <div class="character-bck">
 
-                    <div class="character-bg" style="--bg-image:url('img/bibi.webp');">
-                    </div>
+                                            <div class="character-bg" style="--bg-image:url('img/bibi.webp');">
+                                            </div>
 
-                </div>
-                <div class="character-image">
+                                        </div>
+                                        <div class="character-image">
 
-                    <img src="img/wait0.webp">
+                                            <img src="img/wait0.webp">
 
-                </div>
+                                        </div>
 
-                <div class="character-name">
-                    nama panggilan
-                </div>
+                                        <div class="character-name">
+                                            nama panggilan
+                                        </div>
 
-            </div>
-            <div class="character bg-putih" data-name="nama lengkap" data-role="nama panggung/gelar"
-                data-description="deskripsi singkat"
-                data-hp="95" data-atk="85" data-def="90"
-                data-story="deskripsi panjang"
-                data-buttons='[{"name":"IG","link":"https://www.instagram.com/canostfightermuaythai/"}]'>
+                                    </div>
+                                    <div class="character bg-putih" data-name="nama lengkap" data-role="nama panggung/gelar"
+                                        data-description="deskripsi singkat"
+                                        data-hp="95" data-atk="85" data-def="90"
+                                        data-story="deskripsi panjang"
+                                        data-buttons='[{"name":"IG","link":"https://www.instagram.com/canostfightermuaythai/"}]'>
 
-                <div class="character-bck">
+                                        <div class="character-bck">
 
-                    <div class="character-bg" style="--bg-image:url('img/bibi.webp');">
-                    </div>
+                                            <div class="character-bg" style="--bg-image:url('img/bibi.webp');">
+                                            </div>
 
-                </div>
-                <div class="character-image">
+                                        </div>
+                                        <div class="character-image">
 
-                    <img src="img/wait0.webp">
+                                            <img src="img/wait0.webp">
 
-                </div>
+                                        </div>
 
-                <div class="character-name">
-                    nama panggilan
-                </div>
+                                        <div class="character-name">
+                                            nama panggilan
+                                        </div>
 
-            </div>
--->
+                                    </div>
+                        -->
         </div>
 
         <div class="character-info">
@@ -2447,9 +2448,9 @@ aspect-ratio: 1;
             </button>
             <br>
             <button class="tmbl" style="font-family: 'Nunito', sans-serif;"
-    onclick="window.location.href='https://www.tiktok.com/@cfm.banjarmasin?_r=1&_t=ZS-9BmFN5EeZkM'">
-    TikTok
-</button>
+                onclick="window.location.href='https://www.tiktok.com/@cfm.banjarmasin?_r=1&_t=ZS-9BmFN5EeZkM'">
+                TikTok
+            </button>
             <br>
             <button class="tmbl"style="font-family: 'Nunito', sans-serif;"
                 onclick="window.location.href='https://wa.me/6285751678089'">
@@ -2463,1342 +2464,1457 @@ aspect-ratio: 1;
             <br>
             <button class="tmbl"style="font-family: 'Nunito', sans-serif;"
                 onclick="showPage('pengumuman')">Pengumuman</button>
-            </button>
-            
+        </button>
 
 
 
-            <br>
-            <br>
+
+        <br>
+        <br>
 
 
-            <button onclick="showPage('home')">
-                KEMBALI
-            </button>
+        <button onclick="showPage('home')">
+            KEMBALI
+        </button>
+    </div>
+</section>
+<section id="pengumuman" class="page">
+
+    <div class="menu-content">
+        <h1>Pengumuman 1</h1>
+        <p>
+            info 1
+        </p>
+        <h1>Pengumuman 2</h1>
+        <p>
+            info 2
+        </p>
+        <h1>Pengumuman 3</h1>
+        <p>
+            info 3
+        </p>
+
+
+        <button onclick="showPage('lain')">
+            KEMBALI
+        </button>
+    </div>
+</section>
+
+<div class="story-overlay" id="storyOverlay">
+
+    <div class="story-panel">
+
+        <div class="story-name" id="storyName">
+            Rizqon
         </div>
-    </section>
-    <section id="pengumuman" class="page">
 
-        <div class="menu-content">
-            <h1>Pengumuman 1</h1>
-            <p>info 1
-            </p>
-            <h1>Pengumuman 2</h1>
-            <p>info 2
-            </p>
-            <h1>Pengumuman 3</h1>
-            <p>info 3
-            </p>
-
-
-            <button onclick="showPage('lain')">
-                KEMBALI
-            </button>
+        <div class="story-role" id="storyRole">
+            FIGHTER
         </div>
-    </section>
 
-    <div class="story-overlay" id="storyOverlay">
-
-        <div class="story-panel">
-
-            <div class="story-name" id="storyName">
-                Rizqon
-            </div>
-
-            <div class="story-role" id="storyRole">
-                FIGHTER
-            </div>
-
-            <div class="story-title">
-                Deskripsi
-            </div>
-
-            <div class="story-text" id="storyText">
-            </div>
-            <div id="storyInstagram"></div>
-
-
-
+        <div class="story-title">
+            Deskripsi
         </div>
+
+        <div class="story-text" id="storyText">
+        </div>
+        <div id="storyInstagram"></div>
+
+
 
     </div>
-    <audio id="clickSound" src="msc/click.mp3" preload="auto"></audio>
-    <script>
-        document.addEventListener('error', function(e) {
-            if (e.target.tagName === 'IMG') {
-                e.target.style.display = 'none';
-            }
-        }, true);
-        const daftarTimer = {
-            timer1: "1945-08-17T10:00:00",
-            timer2: "2020-01-01T00:00:00",
-            timer3: "2024-06-15T12:00:00"
-        };
 
-        function jalankanTimer() {
-            document.querySelectorAll("[data-timer]").forEach(element => {
-                const namaTimer = element.dataset.timer;
-                const tanggalMulai = new Date(daftarTimer[namaTimer]);
-
-                if (!daftarTimer[namaTimer] || isNaN(tanggalMulai)) return;
-
-                function update() {
-                    const sekarang = new Date();
-
-                    let tahun = sekarang.getFullYear() - tanggalMulai.getFullYear();
-                    let bulan = sekarang.getMonth() - tanggalMulai.getMonth();
-
-                    let patokan = new Date(tanggalMulai);
-                    patokan.setFullYear(tanggalMulai.getFullYear() + tahun);
-
-                    if (patokan > sekarang) tahun--;
-
-                    patokan = new Date(tanggalMulai);
-                    patokan.setFullYear(tanggalMulai.getFullYear() + tahun);
-
-                    const bulanAwal = patokan.getMonth();
-                    patokan.setMonth(bulanAwal + bulan);
-
-                    if (patokan > sekarang) bulan--;
-
-                    patokan = new Date(tanggalMulai);
-                    patokan.setFullYear(tanggalMulai.getFullYear() + tahun);
-                    patokan.setMonth(patokan.getMonth() + bulan);
-
-                    const selisih = sekarang - patokan;
-
-                    const hari = Math.floor(selisih / 86400000);
-                    const jam = Math.floor(selisih % 86400000 / 3600000);
-                    const menit = Math.floor(selisih % 3600000 / 60000);
-                    const detik = Math.floor(selisih % 60000 / 1000);
-
-                    element.textContent =
-                    `${tahun} Tahun ${bulan} Bulan ${hari} Hari ` +
-                    `${String(jam).padStart(2, "0")} Jam ` +
-                    `${String(menit).padStart(2, "0")} Menit ` +
-                    `${String(detik).padStart(2, "0")} Detik`;
-                }
-
-                update();
-
-                if (element.dataset.timerInterval) {
-                    clearInterval(Number(element.dataset.timerInterval));
-                }
-
-                element.dataset.timerInterval = setInterval(update, 1000);
-            });
+</div>
+<audio id="clickSound" src="msc/click.mp3" preload="auto"></audio>
+<script>
+    document.addEventListener('error', function(e) {
+        if (e.target.tagName === 'IMG') {
+            e.target.style.display = 'none';
         }
+    }, true);
+    const daftarTimer = {
+        timer1: "1945-08-17T10:00:00",
+        timer2: "2020-01-01T00:00:00",
+        timer3: "2024-06-15T12:00:00"
+    };
 
-        jalankanTimer();
+    function jalankanTimer() {
+        document.querySelectorAll("[data-timer]").forEach(element => {
+            const namaTimer = element.dataset.timer;
+            const tanggalMulai = new Date(daftarTimer[namaTimer]);
 
-        function bukaGaleri(card) {
-            playClick();
+            if (!daftarTimer[namaTimer] || isNaN(tanggalMulai)) return;
 
-            document.getElementById("galleryDetailTitle").textContent =
-            card.dataset.title;
+            function update() {
+                const sekarang = new Date();
 
-            document.getElementById("galleryDetailText").textContent =
-            card.dataset.description;
+                let tahun = sekarang.getFullYear() - tanggalMulai.getFullYear();
+                let bulan = sekarang.getMonth() - tanggalMulai.getMonth();
 
-            const linkArea = document.getElementById("galleryDetailLink");
+                let patokan = new Date(tanggalMulai);
+                patokan.setFullYear(tanggalMulai.getFullYear() + tahun);
 
-            linkArea.innerHTML = "";
+                if (patokan > sekarang) tahun--;
 
-            if (card.dataset.link) {
-                const button = document.createElement("button");
+                patokan = new Date(tanggalMulai);
+                patokan.setFullYear(tanggalMulai.getFullYear() + tahun);
 
-                button.className = "story-instagram-button";
-                button.textContent = "BELI";
+                const bulanAwal = patokan.getMonth();
+                patokan.setMonth(bulanAwal + bulan);
 
-                button.onclick = function(e) {
-                    e.stopPropagation();
+                if (patokan > sekarang) bulan--;
 
-                    const namaProduk = card.dataset.category + " " + card.dataset.title;
-                    const hargaProduk = card.dataset.description;
+                patokan = new Date(tanggalMulai);
+                patokan.setFullYear(tanggalMulai.getFullYear() + tahun);
+                patokan.setMonth(patokan.getMonth() + bulan);
 
-                    const pesan = `Permisi kak, saya ingin betakon ketersediaan produk ${namaProduk} seharga ${hargaProduk}. masih ada kh stoknya pian?`;
+                const selisih = sekarang - patokan;
 
-                    window.location.href =
-                    card.dataset.link + "?text=" + encodeURIComponent(pesan);
-                };
+                const hari = Math.floor(selisih / 86400000);
+                const jam = Math.floor(selisih % 86400000 / 3600000);
+                const menit = Math.floor(selisih % 3600000 / 60000);
+                const detik = Math.floor(selisih % 60000 / 1000);
 
-                linkArea.appendChild(button);
-                linkArea.style.display = "flex";
-            } else {
-                linkArea.style.display = "none";
+                element.textContent =
+                `${tahun} Tahun ${bulan} Bulan ${hari} Hari ` +
+                `${String(jam).padStart(2, "0")} Jam ` +
+                `${String(menit).padStart(2, "0")} Menit ` +
+                `${String(detik).padStart(2, "0")} Detik`;
             }
 
-            linkArea.style.justifyContent = "center";
-            linkArea.style.marginTop = "20px";
+            update();
 
-            document.getElementById("galleryOverlay").style.display = "flex";
+            if (element.dataset.timerInterval) {
+                clearInterval(Number(element.dataset.timerInterval));
+            }
+
+            element.dataset.timerInterval = setInterval(update, 1000);
+        });
+    }
+
+    jalankanTimer();
+
+    function bukaGaleri(card) {
+        playClick();
+
+        document.getElementById("galleryDetailTitle").textContent =
+        card.dataset.title;
+
+        document.getElementById("galleryDetailText").textContent =
+        card.dataset.description;
+
+        const linkArea = document.getElementById("galleryDetailLink");
+
+        linkArea.innerHTML = "";
+
+        if (card.dataset.link) {
+            const button = document.createElement("button");
+
+            button.className = "story-instagram-button";
+            button.textContent = "BELI";
+
+            button.onclick = function(e) {
+                e.stopPropagation();
+
+                const namaProduk = card.dataset.category + " " + card.dataset.title;
+                const hargaProduk = card.dataset.description;
+
+                const pesan = `Permisi kak, saya ingin betakon ketersediaan produk ${namaProduk} seharga ${hargaProduk}. masih ada kh stoknya pian?`;
+
+                window.location.href =
+                card.dataset.link + "?text=" + encodeURIComponent(pesan);
+            };
+
+            linkArea.appendChild(button);
+            linkArea.style.display = "flex";
+        } else {
+            linkArea.style.display = "none";
         }
 
-        function tutupGaleri() {
-            const gallery = document.getElementById("galleryOverlay");
+        linkArea.style.justifyContent = "center";
+        linkArea.style.marginTop = "20px";
 
-            gallery.style.animation = "storyFadeOut 0.4s ease";
+        document.getElementById("galleryOverlay").style.display = "flex";
+    }
 
-            setTimeout(() => {
-                gallery.style.display = "none";
-                gallery.style.animation = "storyFade 0.4s ease";
-            }, 400);
-        } document.getElementById("galleryOverlay").addEventListener("click", function (e) {
-                if (e.target === this) {
-                    tutupGaleri();
-                }
-            });
-       const dataPrestasi = {
-    "PORPROV XI 2022": [{
-        foto: "img/PPXI/ray.webp",
-        judul: "RAY",
-        namaPemenang: "EMAS",
-        keterangan: "KELAS FIGHT 65 KG PUTRA",
-        label: "①",
-        warna: "#FFD700"
-    },
+    function tutupGaleri() {
+        const gallery = document.getElementById("galleryOverlay");
+
+        gallery.style.animation = "storyFadeOut 0.4s ease";
+
+        setTimeout(() => {
+            gallery.style.display = "none";
+            gallery.style.animation = "storyFade 0.4s ease";
+        }, 400);
+    } document.getElementById("galleryOverlay").addEventListener("click", function (e) {
+            if (e.target === this) {
+                tutupGaleri();
+            }
+        });
+    const dataPrestasi = {
+        "PORPROV XI 2022 (TANDING)": [{
+            foto: "img/PPXI/ray.webp",
+            judul: "RAY",
+            namaPemenang: "EMAS",
+            keterangan: "KELAS FIGHT 65 KG PUTRA",
+            label: "①",
+            warna: "#FFD700"
+        },
+            {
+                foto: "img/PPXI/akmal.webp",
+                judul: "AKMAL",
+                namaPemenang: "EMAS",
+                keterangan: "KELAS FIGHT 80 KG PUTRA",
+                label: "①",
+                warna: "#FFD700"
+            },
+            {
+                foto: "img/PPXI/novi.webp",
+                judul: "NOVI",
+                namaPemenang: "PERAK",
+                keterangan: "KELAS FIGHT 57 PUTRI",
+                label: "②",
+                warna: "#C0C0C0"
+            }, {
+                foto: "img/PPXI/rohma.webp",
+                judul: "ROHMA",
+                namaPemenang: "PERAK",
+                keterangan: "KELAS FIGHT 60 KG PUTRI",
+                label: "②",
+                warna: "#C0C0C0"
+            }, {
+                foto: "img/PPXI/yadin.webp",
+                judul: "YADIN",
+                namaPemenang: "PERAK",
+                keterangan: "KELAS FIGHT 80+ PUTRA",
+                label: "②",
+                warna: "#C0C0C0"
+            },
+            
+            {
+                foto: "img/PPXI/bahtiar.webp",
+                judul: "BAHTIAR",
+                namaPemenang: "PERUNGGU",
+                keterangan: "KELAS FIGHT 45 PUTRA",
+                label: "③",
+                warna: "#CD7F32"
+            },
+            {
+                foto: "img/PPXI/saddam.webp",
+                judul: "SADAM",
+                namaPemenang: "PERUNGGU",
+                keterangan: "KELAS FIGHT 48 PUTRA",
+                label: "③",
+                warna: "#CD7F32"
+            },
+            {
+                foto: "img/PPXI/nizar.webp",
+                judul: "NIZAR",
+                namaPemenang: "PERUNGGU",
+                keterangan: "KELAS FIGHT 54 PUTRA",
+                label: "③",
+                warna: "#CD7F32"
+            },
+            {
+                foto: "img/PPXI/bede.webp",
+                judul: "BEDE",
+                namaPemenang: "PERUNGGU",
+                keterangan: "KELAS FIGHT 63,5 PUTRA",
+                label: "③",
+                warna: "#CD7F32"
+            }],
+            "PORPROV XI 2022 (SENI)": [{
+                foto: "img/PPXI/neli.webp",
+                judul: "NELI",
+                namaPemenang: "PERAK",
+                keterangan: "KELAS SENI WAIKRU PUTRI",
+                label: "②",
+                warna: "#C0C0C0"
+            },
+            {
+                foto: "img/PPXI/dayat.webp",
+                judul: "DAYAT",
+                namaPemenang: "PERAK",
+                keterangan: "KELAS SENI WAIKRU PUTRA",
+                label: "②",
+                warna: "#C0C0C0"
+            }],
+        "PORPROV XII 2025 (TANDING)": [{
+            foto: "img/PPXII/lutfi.webp",
+            judul: "LUTFI",
+            namaPemenang: "EMAS",
+            keterangan: "KELAS FIGHT 45 KG PUTRA",
+            label: "①",
+            warna: "#FFD700"
+        }, {
+            foto: "img/PPXII/nadia.webp",
+            judul: "NADIA",
+            namaPemenang: "EMAS",
+            keterangan: "KELAS FIGHT 45 KG PUTRI",
+            label: "①",
+            warna: "#FFD700"
+        }, {
+            foto: "img/PPXII/rohma.webp",
+            judul: "ROHMA",
+            namaPemenang: "EMAS",
+            keterangan: "KELAS FIGHT 60 KG PUTRI",
+            label: "①",
+            warna: "#FFD700"
+        }, {
+            foto: "img/PPXII/aldi.webp",
+            judul: "ALDI",
+            namaPemenang: "EMAS",
+            keterangan: "KELAS FIGHT 67 KG PUTRA",
+            label: "①",
+            warna: "#FFD700"
+        }, {
+            foto: "img/PPXII/lana.webp",
+            judul: "LANA",
+            namaPemenang: "EMAS",
+            keterangan: "KELAS FIGHT 71 KG PUTRA",
+            label: "①",
+            warna: "#FFD700"
+        }, {
+            foto: "img/PPXII/akmal.webp",
+            judul: "AKMAL",
+            namaPemenang: "EMAS",
+            keterangan: "KELAS FIGHT 75 KG PUTRA",
+            label: "①",
+            warna: "#FFD700"
+        }, {
+            foto: "img/PPXII/aksay.webp",
+            judul: "AKSAY",
+            namaPemenang: "EMAS",
+            keterangan: "KELAS FIGHT 81 KG PUTRA",
+            label: "①",
+            warna: "#FFD700"
+        }, {
+            foto: "img/PPXII/sam.webp",
+            judul: "SAM",
+            namaPemenang: "EMAS",
+            keterangan: "KELAS FIGHT 91 KG PUTRA",
+            label: "①",
+            warna: "#FFD700"
+        },{
+                foto: "img/PPXII/aulya.webp",
+                judul: "AULYA",
+                namaPemenang: "PERAK",
+                keterangan: "Kelas Fight 48 KG Putri",
+                label: "②",
+                warna: "#C0C0C0"
+            },
+            {
+                foto: "img/PPXII/emma.webp",
+                judul: "EMMA",
+                namaPemenang: "PERAK",
+                keterangan: "Kelas Fight 51 KG Putri",
+                label: "②",
+                warna: "#C0C0C0"
+            },
+            {
+                foto: "img/PPXII/krisna.webp",
+                judul: "KRISNA",
+                namaPemenang: "PERAK",
+                keterangan: "Kelas Fight 60 KG Putra",
+                label: "②",
+                warna: "#C0C0C0"
+            },
+            {
+                foto: "img/PPXII/eka.webp",
+                judul: "EKA",
+                namaPemenang: "PERAK",
+                keterangan: "Kelas Fight 67 KG Putri",
+                label: "②",
+                warna: "#C0C0C0"
+            },
+            {
+                foto: "img/PPXII/safuani.webp",
+                judul: "SAFUANI",
+                namaPemenang: "PERUNGGU",
+                keterangan: "Kelas Fight 43 KG Putra",
+                label: "③",
+                warna: "#CD7F32"
+            },
+            {
+                foto: "img/PPXII/meilisa.webp",
+                judul: "MEILISA",
+                namaPemenang: "PERUNGGU",
+                keterangan: "Kelas Fight 65 KG Putri",
+                label: "③",
+                warna: "#CD7F32"
+            }],    "PORPROV XII 2025 (SENI)": [{
     {
-        foto: "img/PPXI/akmal.webp",
-        judul: "AKMAL",
-        namaPemenang: "EMAS",
-        keterangan: "KELAS FIGHT 80 KG PUTRA",
-        label: "①",
-        warna: "#FFD700"
-    },
-    {
-        foto: "img/PPXI/novi.webp",
-        judul: "NOVI",
-        namaPemenang: "PERAK",
-        keterangan: "KELAS FIGHT 57 PUTRI",
-        label: "②",
-        warna: "#C0C0C0"
-    }, {
-        foto: "img/PPXI/rahma.webp",
-        judul: "RAHMA",
-        namaPemenang: "PERAK",
-        keterangan: "KELAS FIGHT 60 KG PUTRI",
-        label: "②",
-        warna: "#C0C0C0"
-    }, {
-        foto: "img/PPXI/yadin.webp",
-        judul: "YADIN",
-        namaPemenang: "PERAK",
-        keterangan: "KELAS FIGHT 80+ PUTRA",
-        label: "②",
-        warna: "#C0C0C0"
-    },
-    {
-        foto: "img/PPXI/neli.webp",
+        foto: "img/neli.webp",
         judul: "NELI",
         namaPemenang: "PERAK",
-        keterangan: "KELAS SENI WAIKRU PUTRI",
+        keterangan: "Waikru Putri",
         label: "②",
         warna: "#C0C0C0"
     },
     {
-        foto: "img/PPXI/dayat.webp",
-        judul: "DAYAT",
+        foto: "img/aulia & firyal.webp",
+        judul: "AULIA & FIRYAL",
         namaPemenang: "PERAK",
-        keterangan: "KELAS SENI WAIKRU PUTRA",
+        keterangan: "Boran Putri",
         label: "②",
         warna: "#C0C0C0"
     },
     {
-        foto: "img/PPXI/bahtiar.webp",
-        judul: "BAHTIAR",
+        foto: "img/dwi & safuani.webp",
+        judul: "DWI & SAFUANI",
+        namaPemenang: "PERAK",
+        keterangan: "Mix Boran",
+        label: "②",
+        warna: "#C0C0C0"
+    },
+    {
+        foto: "img/dwi-neli-eka.webp",
+        judul: "DWI-NELI-EKA",
+        namaPemenang: "PERAK",
+        keterangan: "Muay Aero Putri",
+        label: "②",
+        warna: "#C0C0C0"
+    },
+    {
+        foto: "img/sharida-lana-firyal.webp",
+        judul: "SHARIDA-LANA-FIRYAL",
+        namaPemenang: "PERAK",
+        keterangan: "Mix Muay Aero",
+        label: "②",
+        warna: "#C0C0C0"
+    },
+    {
+        foto: "img/krisnas.webp",
+        judul: "KRISNA",
         namaPemenang: "PERUNGGU",
-        keterangan: "KELAS FIGHT 45 PUTRA",
+        keterangan: "Waikru Putra",
         label: "③",
         warna: "#CD7F32"
     },
-
     {
-        foto: "img/PPXI/saddam.webp",
-        judul: "SADAM",
+        foto: "img/aldi & saddam.webp",
+        judul: "ALDI & SADDAM",
         namaPemenang: "PERUNGGU",
-        keterangan: "KELAS FIGHT 48 PUTRA",
+        keterangan: "Boran Putra",
         label: "③",
         warna: "#CD7F32"
     },
     {
-        foto: "img/PPXI/nizar.webp",
-        judul: "NIZAR",
+        foto: "img/klinten-akmal-aksay.webp",
+        judul: "KLINTEN-AKMAL-AKSAY",
         namaPemenang: "PERUNGGU",
-        keterangan: "KELAS FIGHT 54 PUTRA",
+        keterangan: "Muay Aero Putra",
         label: "③",
         warna: "#CD7F32"
-    },
-    {
-        foto: "img/PPXI/bede.webp",
-        judul: "BEDE",
-        namaPemenang: "PERUNGGU",
-        keterangan: "KELAS FIGHT 63,5 PUTRA",
-        label: "③",
-        warna: "#CD7F32"
-    }],
-    "PORPROV XII 2025": [{
-        foto: "img/PPXII/lutfi.webp",
-        judul: "LUTFI",
-        namaPemenang: "EMAS",
-        keterangan: "KELAS FIGHT 45 KG PUTRA",
-        label: "①",
-        warna: "#FFD700"
-    }, {
-        foto: "img/PPXII/nadia.webp",
-        judul: "NADIA",
-        namaPemenang: "EMAS",
-        keterangan: "KELAS FIGHT 45 KG PUTRI",
-        label: "①",
-        warna: "#FFD700"
-    }, {
-        foto: "img/PPXII/rahma.webp",
-        judul: "RAHMA",
-        namaPemenang: "EMAS",
-        keterangan: "KELAS FIGHT 60 KG PUTRI",
-        label: "①",
-        warna: "#FFD700"
-    }, {
-        foto: "img/PPXII/aldi.webp",
-        judul: "ALDI",
-        namaPemenang: "EMAS",
-        keterangan: "KELAS FIGHT 67 KG PUTRA",
-        label: "①",
-        warna: "#FFD700"
-    }, {
-        foto: "img/PPXII/lana.webp",
-        judul: "LANA",
-        namaPemenang: "EMAS",
-        keterangan: "KELAS FIGHT 71 KG PUTRA",
-        label: "①",
-        warna: "#FFD700"
-    }, {
-        foto: "img/PPXII/akmal.webp",
-        judul: "AKMAL",
-        namaPemenang: "EMAS",
-        keterangan: "KELAS FIGHT 75 KG PUTRA",
-        label: "①",
-        warna: "#FFD700"
-    }, {
-        foto: "img/PPXII/aksay.webp",
-        judul: "AKSAY",
-        namaPemenang: "EMAS",
-        keterangan: "KELAS FIGHT 81 KG PUTRA",
-        label: "①",
-        warna: "#FFD700"
-    }, {
-        foto: "img/PPXII/sam.webp",
-        judul: "SAM",
-        namaPemenang: "EMAS",
-        keterangan: "KELAS FIGHT 91 KG PUTRA",
-        label: "①",
-        warna: "#FFD700"
+    }
     }]
-};
+    };
 
-        const instagramPrestasi = {
-            "PORPROV XI 2022": "https://www.baritopost.co.id/muaythai-banjarmasin-panen-medali-porprov-kalsel/",
-            "INDRA": "https://www.instagram.com/username2/",
-            "BUDI": "https://www.instagram.com/username3/",
-            "ANDI": "https://www.instagram.com/username4/"
-        };
-        function bukaInstagramPrestasi(nama) {
-            playClick();
+    const instagramPrestasi = {
+        "PORPROV XI 2022": "https://www.baritopost.co.id/muaythai-banjarmasin-panen-medali-porprov-kalsel/",
+        "INDRA": "https://www.instagram.com/username2/",
+        "BUDI": "https://www.instagram.com/username3/",
+        "ANDI": "https://www.instagram.com/username4/"
+    };
+    function bukaInstagramPrestasi(nama) {
+        playClick();
 
-            const link = instagramPrestasi[nama];
+        const link = instagramPrestasi[nama];
 
-            if (link) {
-                window.location.href = link;
-            }
+        if (link) {
+            window.location.href = link;
         }
+    }
 
-        const dataPrestasi2 = {};
+    const dataPrestasi2 = {};
 
-        const dataPrestasi3 = {
-            "GUMSHIELD": [{
-                foto: "img/store/gsrox.webp",
-                judul: "ROX",
+    const dataPrestasi3 = {
+        "GUMSHIELD": [{
+            foto: "img/store/gsrox.webp",
+            judul: "ROX",
+            namaPemenang: ".",
+            keterangan: "Rp 500.000",
+            link: "https://wa.me/6285751678089"
+        },
+            {
+                foto: "img/store/gsbn.webp",
+                judul: "BN",
                 namaPemenang: ".",
-                keterangan: "Rp 500.000",
-                link: "https://wa.me/6285751678089"
+                keterangan: "Rp 300.000",
+                link: "https://link-pembelian-produk.com"
             },
-                {
-                    foto: "img/store/gsbn.webp",
-                    judul: "BN",
-                    namaPemenang: ".",
-                    keterangan: "Rp 300.000",
-                    link: "https://link-pembelian-produk.com"
-                },
-                {
-                    foto: "img/store/gskwk.webp",
-                    judul: "KWK",
-                    namaPemenang: ".",
-                    keterangan: "Rp 1.000.000",
-                    link: "https://link-pembelian-produk.com"
-                }],
-
-            "GLOVES": [{
-                foto: "img/store/gvtwins.webp",
-                judul: "TWINS",
+            {
+                foto: "img/store/gskwk.webp",
+                judul: "KWK",
                 namaPemenang: ".",
                 keterangan: "Rp 1.000.000",
                 link: "https://link-pembelian-produk.com"
-            },
-                {
-                    foto: "img/store/gvyk.webp",
-                    judul: "YOKKAO",
-                    namaPemenang: ".",
-                    keterangan: "Rp 5.000.000",
-                    link: "https://link-pembelian-produk.com"
-                }]
+            }],
+
+        "GLOVES": [{
+            foto: "img/store/gvtwins.webp",
+            judul: "TWINS",
+            namaPemenang: ".",
+            keterangan: "Rp 1.000.000",
+            link: "https://link-pembelian-produk.com"
+        },
+            {
+                foto: "img/store/gvyk.webp",
+                judul: "YOKKAO",
+                namaPemenang: ".",
+                keterangan: "Rp 5.000.000",
+                link: "https://link-pembelian-produk.com"
+            }]
+    };
+    function ambilDataPrestasi(nomor) {
+        if (nomor === 1) return dataPrestasi;
+        if (nomor === 2) return dataPrestasi2;
+        if (nomor === 3) return dataPrestasi3;
+        return {};
+    }
+
+    function ambilElemenPrestasi(nomor) {
+        const akhiran = nomor === 1 ? "": nomor;
+
+        return {
+            daftar: document.getElementById("daftarPrestasi" + akhiran),
+            foto: document.getElementById("fotoPrestasi" + akhiran),
+            isiFoto: document.getElementById("isiFotoPrestasi" + akhiran),
+            tombolFoto: document.getElementById("kembaliFotoPrestasi" + akhiran),
+            tombolHome: document.getElementById("tombolKembaliPrestasi" + akhiran)
         };
-        function ambilDataPrestasi(nomor) {
-            if (nomor === 1) return dataPrestasi;
-            if (nomor === 2) return dataPrestasi2;
-            if (nomor === 3) return dataPrestasi3;
-            return {};
-        }
+    }
+    function tampilkanDaftarPrestasi(nomor) {
+        const data = ambilDataPrestasi(nomor);
+        const el = ambilElemenPrestasi(nomor);
 
-        function ambilElemenPrestasi(nomor) {
-            const akhiran = nomor === 1 ? "": nomor;
+        const urutan = Object.entries(data).sort(
+            (a, b) => b[1].length - a[1].length
+        );
 
-            return {
-                daftar: document.getElementById("daftarPrestasi" + akhiran),
-                foto: document.getElementById("fotoPrestasi" + akhiran),
-                isiFoto: document.getElementById("isiFotoPrestasi" + akhiran),
-                tombolFoto: document.getElementById("kembaliFotoPrestasi" + akhiran),
-                tombolHome: document.getElementById("tombolKembaliPrestasi" + akhiran)
-            };
-        }
-        function tampilkanDaftarPrestasi(nomor) {
-            const data = ambilDataPrestasi(nomor);
-            const el = ambilElemenPrestasi(nomor);
+        el.daftar.innerHTML = urutan.map(([nama, foto]) => `
+            <div class="item-prestasi">
+            <div class="prestasi-info"
+            onclick="bukaPrestasi('${nama}', ${nomor})"
+            style="flex:1;cursor:pointer;">
+            <span>${nama}</span>
+            <span class="prestasi-jumlah">${foto.length} ${nomor === 1 ? 'Prestasi': nomor === 2 ? 'Foto': 'Produk'}</span>
+            </div>
+            ${nomor === 1 ? `
+            <button class="prestasi-instagram"
+            onclick="event.stopPropagation(); bukaInstagramPrestasi('${nama}')">🌐</button>
+            `: ""}
+            </div>
+            `).join("");
 
-            const urutan = Object.entries(data).sort(
-                (a, b) => b[1].length - a[1].length
-            );
 
-            el.daftar.innerHTML = urutan.map(([nama, foto]) => `
-                <div class="item-prestasi">
-                <div class="prestasi-info"
-                onclick="bukaPrestasi('${nama}', ${nomor})"
-                style="flex:1;cursor:pointer;">
-                <span>${nama}</span>
-                <span class="prestasi-jumlah">${foto.length} ${nomor === 1 ? 'Prestasi': nomor === 2 ? 'Foto': 'Produk'}</span>
+    }
+
+    async function bukaPrestasi(nama, nomor) {
+        playClick();
+
+        const data = ambilDataPrestasi(nomor);
+        const el = ambilElemenPrestasi(nomor);
+        const durasi = 500;
+
+        [el.daftar,
+            el.tombolHome].forEach(element => {
+                element.style.transition = "opacity 0.5s ease";
+                element.style.opacity = "0";
+            });
+
+        setTimeout(async () => {
+            el.daftar.style.display = "none";
+            el.tombolHome.style.display = "none";
+
+            el.isiFoto.innerHTML = data[nama].map(item => `
+                <div class="gallery-card"
+                onclick="bukaGaleri(this)"
+                data-category="${nama}"
+                data-title="${nomor === 3 ? item.judul: (item.namaPemenang || item.judul)}"
+
+                data-description="${item.keterangan}"
+                data-link="${item.link || ''}">
+                <div class="gallery-image">
+                <img src="${item.foto}">
                 </div>
-                ${nomor === 1 ? `
-                <button class="prestasi-instagram"
-                onclick="event.stopPropagation(); bukaInstagramPrestasi('${nama}')">🌐</button>
+                <div class="gallery-title">${item.judul}</div>
+
+                ${item.label ? `
+                <div class="gallery-label"
+                style="--label-color: ${item.warna || 'white'};">
+                ${item.label}
+                </div>
                 `: ""}
                 </div>
                 `).join("");
 
+            el.foto.style.transition = "none";
+            el.tombolFoto.style.transition = "none";
 
-        }
-
-        async function bukaPrestasi(nama, nomor) {
-            playClick();
-
-            const data = ambilDataPrestasi(nomor);
-            const el = ambilElemenPrestasi(nomor);
-            const durasi = 500;
-
-            [el.daftar,
-                el.tombolHome].forEach(element => {
-                    element.style.transition = "opacity 0.5s ease";
-                    element.style.opacity = "0";
-                });
-
-            setTimeout(async () => {
-                el.daftar.style.display = "none";
-                el.tombolHome.style.display = "none";
-
-                el.isiFoto.innerHTML = data[nama].map(item => `
-                    <div class="gallery-card"
-                    onclick="bukaGaleri(this)"
-                    data-category="${nama}"
-                    data-title="${nomor === 3 ? item.judul: (item.namaPemenang || item.judul)}"
-
-                    data-description="${item.keterangan}"
-                    data-link="${item.link || ''}">
-                    <div class="gallery-image">
-                    <img src="${item.foto}">
-                    </div>
-                    <div class="gallery-title">${item.judul}</div>
-
-                    ${item.label ? `
-                    <div class="gallery-label"
-                    style="--label-color: ${item.warna || 'white'};">
-                    ${item.label}
-                    </div>
-                    `: ""}
-                    </div>
-                    `).join("");
-
-                el.foto.style.transition = "none";
-                el.tombolFoto.style.transition = "none";
-
-                el.foto.style.display = "block";
-                el.tombolFoto.style.display = "block";
-
-                el.foto.style.opacity = "0";
-                el.tombolFoto.style.opacity = "0";
-
-                el.foto.scrollTop = 0;
-
-                const gambar = [...el.isiFoto.querySelectorAll("img")];
-
-                await Promise.all(gambar.map(async img => {
-                    if (!img.complete) {
-                        await new Promise(resolve => {
-                            img.onload = resolve;
-                            img.onerror = resolve;
-                        });
-                    }
-
-                    if (img.decode) {
-                        await img.decode().catch(() => {});
-                    }
-                }));
-
-                requestAnimationFrame(() => {
-                    requestAnimationFrame(() => {
-                        el.foto.style.transition = "opacity 0.5s ease";
-                        el.tombolFoto.style.transition = "opacity 0.5s ease";
-
-                        el.foto.style.opacity = "1";
-                        el.tombolFoto.style.opacity = "1";
-                    });
-                });
-
-            }, durasi);
-        }
-        function kembaliDaftarPrestasi(nomor) {
-            playClick();
-
-            const el = ambilElemenPrestasi(nomor);
-            const durasi = 500;
+            el.foto.style.display = "block";
+            el.tombolFoto.style.display = "block";
 
             el.foto.style.opacity = "0";
             el.tombolFoto.style.opacity = "0";
 
-            setTimeout(() => {
-                el.foto.style.display = "none";
-                el.tombolFoto.style.display = "none";
+            el.foto.scrollTop = 0;
 
-                el.daftar.style.display = "flex";
-                el.tombolHome.style.display = "block";
+            const gambar = [...el.isiFoto.querySelectorAll("img")];
 
-                el.daftar.style.opacity = "0";
-                el.tombolHome.style.opacity = "0";
+            await Promise.all(gambar.map(async img => {
+                if (!img.complete) {
+                    await new Promise(resolve => {
+                        img.onload = resolve;
+                        img.onerror = resolve;
+                    });
+                }
 
-                requestAnimationFrame(() => requestAnimationFrame(() => {
-                    el.daftar.style.opacity = "1";
-                    el.tombolHome.style.opacity = "1";
-                }));
-            }, durasi);
-        }
-
-        tampilkanDaftarPrestasi(1);
-        tampilkanDaftarPrestasi(2);
-        tampilkanDaftarPrestasi(3);
-        function showPage(id) {
-            const current = document.querySelector(".page.active, #intro.active");
-            const next = document.getElementById(id);
-
-            if (!next || current === next) return;
-
-            if (current) {
-                current.classList.remove("active");
-            }
-
-            setTimeout(() => {
-                next.classList.add("active");
-
-                if (!next.classList.contains("character-page")) return;
-
-                let index = getLastCharacter(next);
-
-                const characters = getCharacters(next);
-
-                if (!characters.length) return;
-
-                index = Math.max(0, Math.min(index, characters.length - 1));
-
-                aturPosisiAwal(next, index);
-
-            },
-                500);
-        }
-
-        let characterStates = {};
-
-        function getCharacterPage() {
-
-            return document.querySelector(
-                ".character-page.active"
-            );
-        }
-
-
-        function getCharacterContainer(page = getCharacterPage()) {
-
-            return page
-            ? page.querySelector(".character-container"): null;
-        }
-
-
-        function getCharacters(page = getCharacterPage()) {
-
-            const container =
-            getCharacterContainer(page);
-
-            return container
-            ? container.querySelectorAll(".character"): [];
-        }
-
-
-
-        function getCharacterState(page) {
-
-            if (!page) return null;
-
-            const id = page.id;
-
-            if (!characterStates[id]) {
-
-                characterStates[id] = {
-
-                    currentIndex: 0,
-                    wheelBusy: false,
-                    isMoving: false,
-                    scrollFrame: null
-
-                };
-
-            }
-
-            return characterStates[id];
-        }
-        function aturPosisiAwal(page, index) {
-            const container = getCharacterContainer(page);
-            const characters = getCharacters(page);
-            const state = getCharacterState(page);
-
-            if (!container || !characters.length) return;
-            if (index < 0 || index >= characters.length) return;
-
-            const target = characters[index];
-
-            state.currentIndex = index;
-            state.isMoving = true;
-
-            saveLastCharacter(page, index);
-
-            characters.forEach(character => {
-                character.classList.remove("active");
-            });
-
-            target.classList.add("active");
-            updateInfo(target);
-
-            container.style.scrollSnapType = "none";
+                if (img.decode) {
+                    await img.decode().catch(() => {});
+                }
+            }));
 
             requestAnimationFrame(() => {
-                const containerRect = container.getBoundingClientRect();
-                const targetRect = target.getBoundingClientRect();
-
-                const posisiTengah =
-                targetRect.left +
-                targetRect.width / 2;
-
-                const posisiContainer =
-                containerRect.left +
-                container.clientWidth / 2;
-
-                container.scrollTo({
-                    left: container.scrollLeft + posisiTengah - posisiContainer,
-                    behavior: "auto"
-                });
-
                 requestAnimationFrame(() => {
-                    container.style.scrollSnapType = "x mandatory";
+                    el.foto.style.transition = "opacity 0.5s ease";
+                    el.tombolFoto.style.transition = "opacity 0.5s ease";
 
-                    state.currentIndex = index;
-                    saveLastCharacter(page, index);
-
-                    setTimeout(() => {
-                        state.isMoving = false;
-                    }, 400);
+                    el.foto.style.opacity = "1";
+                    el.tombolFoto.style.opacity = "1";
                 });
             });
+
+        }, durasi);
+    }
+    function kembaliDaftarPrestasi(nomor) {
+        playClick();
+
+        const el = ambilElemenPrestasi(nomor);
+        const durasi = 500;
+
+        el.foto.style.opacity = "0";
+        el.tombolFoto.style.opacity = "0";
+
+        setTimeout(() => {
+            el.foto.style.display = "none";
+            el.tombolFoto.style.display = "none";
+
+            el.daftar.style.display = "flex";
+            el.tombolHome.style.display = "block";
+
+            el.daftar.style.opacity = "0";
+            el.tombolHome.style.opacity = "0";
+
+            requestAnimationFrame(() => requestAnimationFrame(() => {
+                el.daftar.style.opacity = "1";
+                el.tombolHome.style.opacity = "1";
+            }));
+        }, durasi);
+    }
+
+    tampilkanDaftarPrestasi(1);
+    tampilkanDaftarPrestasi(2);
+    tampilkanDaftarPrestasi(3);
+    function showPage(id) {
+        const current = document.querySelector(".page.active, #intro.active");
+        const next = document.getElementById(id);
+
+        if (!next || current === next) return;
+
+        if (current) {
+            current.classList.remove("active");
         }
 
-        function getStatColor(value) {
-            value = Math.max(0, Math.min(100, Number(value) || 0));
+        setTimeout(() => {
+            next.classList.add("active");
 
-            let r,
-            g,
-            b;
+            if (!next.classList.contains("character-page")) return;
 
-            if (value <= 19) {
-                // MERAH TUA
-                const t = value / 19;
+            let index = getLastCharacter(next);
 
-                r = 220;
-                g = Math.round(38 + (115 - 38) * t);
-                b = Math.round(38 - 38 * t);
+            const characters = getCharacters(next);
 
-            } else if (value <= 39) {
-                // MERAH-ORANYE menuju ORANYE
-                const t = (value - 19) / 20;
+            if (!characters.length) return;
 
-                r = 249;
-                g = Math.round(115 + (115 - 115) * t);
-                b = Math.round(0 + (22 - 0) * t);
+            index = Math.max(0, Math.min(index, characters.length - 1));
 
-            } else if (value <= 59) {
-                // ORANYE menuju KUNING
-                const t = (value - 39) / 20;
+            aturPosisiAwal(next, index);
 
-                r = Math.round(249 - 15 * t);
-                g = Math.round(115 + 38 * t);
-                b = Math.round(22 + 3 * t);
+        },
+            500);
+    }
 
-            } else if (value <= 79) {
-                // KUNING menuju HIJAU MUDA
-                const t = (value - 59) / 20;
+    let characterStates = {};
 
-                r = Math.round(234 - 102 * t);
-                g = Math.round(179 + 25 * t);
-                b = Math.round(11 + 48 * t);
+    function getCharacterPage() {
 
-            } else {
-                // HIJAU MUDA menuju HIJAU TERANG
-                const t = (value - 79) / 21;
+        return document.querySelector(
+            ".character-page.active"
+        );
+    }
 
-                r = Math.round(132 - 98 * t);
-                g = Math.round(204 + 47 * t);
-                b = Math.round(89 - 55 * t);
-            }
 
-            return `rgb(${r}, ${g}, ${b})`;
+    function getCharacterContainer(page = getCharacterPage()) {
+
+        return page
+        ? page.querySelector(".character-container"): null;
+    }
+
+
+    function getCharacters(page = getCharacterPage()) {
+
+        const container =
+        getCharacterContainer(page);
+
+        return container
+        ? container.querySelectorAll(".character"): [];
+    }
+
+
+
+    function getCharacterState(page) {
+
+        if (!page) return null;
+
+        const id = page.id;
+
+        if (!characterStates[id]) {
+
+            characterStates[id] = {
+
+                currentIndex: 0,
+                wheelBusy: false,
+                isMoving: false,
+                scrollFrame: null
+
+            };
+
         }
-        function updateInfo(character) {
 
-            const page =
-            character.closest(".character-page");
+        return characterStates[id];
+    }
+    function aturPosisiAwal(page, index) {
+        const container = getCharacterContainer(page);
+        const characters = getCharacters(page);
+        const state = getCharacterState(page);
 
-            if (!page) return;
+        if (!container || !characters.length) return;
+        if (index < 0 || index >= characters.length) return;
 
-            const info =
-            page.querySelector(".character-info");
+        const target = characters[index];
 
-            const role =
-            page.querySelector(".role");
+        state.currentIndex = index;
+        state.isMoving = true;
 
-            const description =
-            page.querySelector(".description");
+        saveLastCharacter(page, index);
 
-            const hp =
-            page.querySelector(".hp");
+        characters.forEach(character => {
+            character.classList.remove("active");
+        });
 
-            const atk =
-            page.querySelector(".atk");
+        target.classList.add("active");
+        updateInfo(target);
 
-            const def =
-            page.querySelector(".def");
+        container.style.scrollSnapType = "none";
 
+        requestAnimationFrame(() => {
+            const containerRect = container.getBoundingClientRect();
+            const targetRect = target.getBoundingClientRect();
 
-            if (!info) return;
+            const posisiTengah =
+            targetRect.left +
+            targetRect.width / 2;
 
+            const posisiContainer =
+            containerRect.left +
+            container.clientWidth / 2;
 
-            info.classList.remove("info-animate");
-
-            void info.offsetWidth;
-
-
-            role.textContent =
-            character.dataset.role;
-
-            description.textContent =
-            character.dataset.description;
-
-            hp.textContent = character.dataset.hp;
-            atk.textContent = character.dataset.atk;
-            def.textContent = character.dataset.def;
-
-            // WARNA STAT OTOMATIS
-            hp.style.color = getStatColor(character.dataset.hp);
-            atk.style.color = getStatColor(character.dataset.atk);
-            def.style.color = getStatColor(character.dataset.def);
-
+            container.scrollTo({
+                left: container.scrollLeft + posisiTengah - posisiContainer,
+                behavior: "auto"
+            });
 
             requestAnimationFrame(() => {
+                container.style.scrollSnapType = "x mandatory";
 
-                info.classList.add(
-                    "info-animate"
-                );
+                state.currentIndex = index;
+                saveLastCharacter(page, index);
 
+                setTimeout(() => {
+                    state.isMoving = false;
+                }, 400);
             });
+        });
+    }
+
+    function getStatColor(value) {
+        value = Math.max(0, Math.min(100, Number(value) || 0));
+
+        let r,
+        g,
+        b;
+
+        if (value <= 19) {
+            // MERAH TUA
+            const t = value / 19;
+
+            r = 220;
+            g = Math.round(38 + (115 - 38) * t);
+            b = Math.round(38 - 38 * t);
+
+        } else if (value <= 39) {
+            // MERAH-ORANYE menuju ORANYE
+            const t = (value - 19) / 20;
+
+            r = 249;
+            g = Math.round(115 + (115 - 115) * t);
+            b = Math.round(0 + (22 - 0) * t);
+
+        } else if (value <= 59) {
+            // ORANYE menuju KUNING
+            const t = (value - 39) / 20;
+
+            r = Math.round(249 - 15 * t);
+            g = Math.round(115 + 38 * t);
+            b = Math.round(22 + 3 * t);
+
+        } else if (value <= 79) {
+            // KUNING menuju HIJAU MUDA
+            const t = (value - 59) / 20;
+
+            r = Math.round(234 - 102 * t);
+            g = Math.round(179 + 25 * t);
+            b = Math.round(11 + 48 * t);
+
+        } else {
+            // HIJAU MUDA menuju HIJAU TERANG
+            const t = (value - 79) / 21;
+
+            r = Math.round(132 - 98 * t);
+            g = Math.round(204 + 47 * t);
+            b = Math.round(89 - 55 * t);
         }
 
-        function centerCharacter(
-            index,
-            smooth = true,
-            page = getCharacterPage()
+        return `rgb(${r}, ${g}, ${b})`;
+    }
+    function updateInfo(character) {
+
+        const page =
+        character.closest(".character-page");
+
+        if (!page) return;
+
+        const info =
+        page.querySelector(".character-info");
+
+        const role =
+        page.querySelector(".role");
+
+        const description =
+        page.querySelector(".description");
+
+        const hp =
+        page.querySelector(".hp");
+
+        const atk =
+        page.querySelector(".atk");
+
+        const def =
+        page.querySelector(".def");
+
+
+        if (!info) return;
+
+
+        info.classList.remove("info-animate");
+
+        void info.offsetWidth;
+
+
+        role.textContent =
+        character.dataset.role;
+
+        description.textContent =
+        character.dataset.description;
+
+        hp.textContent = character.dataset.hp;
+        atk.textContent = character.dataset.atk;
+        def.textContent = character.dataset.def;
+
+        // WARNA STAT OTOMATIS
+        hp.style.color = getStatColor(character.dataset.hp);
+        atk.style.color = getStatColor(character.dataset.atk);
+        def.style.color = getStatColor(character.dataset.def);
+
+
+        requestAnimationFrame(() => {
+
+            info.classList.add(
+                "info-animate"
+            );
+
+        });
+    }
+
+    function centerCharacter(
+        index,
+        smooth = true,
+        page = getCharacterPage()
+    ) {
+
+        if (!page) return;
+
+
+        const container =
+        getCharacterContainer(page);
+
+        const characters =
+        getCharacters(page);
+
+        const state =
+        getCharacterState(page);
+
+
+        if (!container || !characters.length) {
+            return;
+        }
+
+
+        if (
+            index < 0 ||
+            index >= characters.length
         ) {
-
-            if (!page) return;
-
-
-            const container =
-            getCharacterContainer(page);
-
-            const characters =
-            getCharacters(page);
-
-            const state =
-            getCharacterState(page);
+            return;
+        }
 
 
-            if (!container || !characters.length) {
-                return;
-            }
+        if (
+            index !== state.currentIndex
+        ) {
+            playClick();
+        }
 
 
-            if (
-                index < 0 ||
-                index >= characters.length
-            ) {
-                return;
-            }
+        state.currentIndex =
+        index;
+        saveLastCharacter(page, index);
+
+        state.isMoving =
+        true;
 
 
-            if (
-                index !== state.currentIndex
-            ) {
-                playClick();
-            }
+        const character =
+        characters[index];
 
 
-            state.currentIndex =
-            index;
-            saveLastCharacter(page, index);
+        characters.forEach(c => {
 
-            state.isMoving =
-            true;
-
-
-            const character =
-            characters[index];
-
-
-            characters.forEach(c => {
-
-                c.classList.remove(
-                    "active"
-                );
-
-            });
-
-
-            character.classList.add(
+            c.classList.remove(
                 "active"
             );
 
+        });
 
-            if (!state.openingStory) {
-                updateInfo(character);
+
+        character.classList.add(
+            "active"
+        );
+
+
+        if (!state.openingStory) {
+            updateInfo(character);
+        }
+
+
+        requestAnimationFrame(() => {
+
+            const containerRect =
+            container.getBoundingClientRect();
+
+            const characterRect =
+            character.getBoundingClientRect();
+
+
+            const containerCenter =
+            containerRect.left +
+            containerRect.width / 2;
+
+
+            const characterCenter =
+            characterRect.left +
+            characterRect.width / 2;
+
+
+            container.scrollTo({
+
+                left:
+                container.scrollLeft +
+                characterCenter -
+                containerCenter,
+
+                behavior:
+                smooth
+                ? "smooth": "auto"
+
+            });
+
+        });
+
+
+        setTimeout(() => {
+
+            state.isMoving =
+            false;
+
+        }, smooth ? 350: 0);
+    }
+    function updateActive(page) {
+        if (!page || !page.classList.contains("active")) return;
+        if (!page) return;
+
+        const container = getCharacterContainer(page);
+        const characters = getCharacters(page);
+        const state = getCharacterState(page);
+
+        if (!container || !characters.length) return;
+
+        if (state.isMoving) return;
+
+        const containerRect = container.getBoundingClientRect();
+
+        const center =
+        containerRect.left + container.clientWidth / 2;
+
+        let closest = null;
+        let distance = Infinity;
+
+        characters.forEach(character => {
+            const rect = character.getBoundingClientRect();
+
+            const characterCenter =
+            rect.left + rect.width / 2;
+
+            const difference = Math.abs(center - characterCenter);
+
+            if (difference < distance) {
+                distance = difference;
+                closest = character;
             }
+        });
+
+        if (!closest) return;
+
+        const current = container.querySelector(".character.active");
+
+        if (current === closest) return;
+
+        if (current) {
+            current.classList.remove("active");
+        }
+
+        closest.classList.add("active");
+
+        playClick();
+        updateInfo(closest);
+
+        state.currentIndex = Array.from(characters).indexOf(closest);
+        saveLastCharacter(page, state.currentIndex);
+    }
+
+    function setupCharacterPage(page) {
+
+        if (!page) return;
 
 
-            requestAnimationFrame(() => {
+        const container =
+        getCharacterContainer(page);
 
-                const containerRect =
-                container.getBoundingClientRect();
+        const characters =
+        getCharacters(page);
 
-                const characterRect =
-                character.getBoundingClientRect();
-
-
-                const containerCenter =
-                containerRect.left +
-                containerRect.width / 2;
+        const state =
+        getCharacterState(page);
 
 
-                const characterCenter =
-                characterRect.left +
-                characterRect.width / 2;
+        if (
+            !container ||
+            !characters.length
+        ) {
+            return;
+        }
 
 
-                container.scrollTo({
 
-                    left:
-                    container.scrollLeft +
-                    characterCenter -
-                    containerCenter,
+        container.addEventListener(
+            "wheel",
+            function (e) {
 
-                    behavior:
-                    smooth
-                    ? "smooth": "auto"
+                if (
+                    !page.classList.contains(
+                        "active"
+                    )
+                ) {
+                    return;
+                }
+
+
+                if (
+                    Math.abs(e.deltaY) <=
+                    Math.abs(e.deltaX)
+                ) {
+                    return;
+                }
+
+
+                e.preventDefault();
+
+
+                if (state.wheelBusy) {
+                    return;
+                }
+
+
+                state.wheelBusy =
+                true;
+
+
+                if (e.deltaY > 0) {
+
+                    if (
+                        state.currentIndex <
+                        characters.length - 1
+                    ) {
+
+                        centerCharacter(
+                            state.currentIndex + 1,
+                            true,
+                            page
+                        );
+
+                    }
+
+                } else {
+
+                    if (
+                        state.currentIndex > 0
+                    ) {
+
+                        centerCharacter(
+                            state.currentIndex - 1,
+                            true,
+                            page
+                        );
+
+                    }
+
+                }
+
+
+                setTimeout(() => {
+
+                    state.wheelBusy = false;
+
+                }, 350);
+
+            },
+            {
+                passive: false
+            }
+        );
+
+
+
+        container.addEventListener("scroll",
+            () => {
+
+                if (state.isMoving || state.scrollFrame !== null) {
+                    return;
+                }
+
+                state.scrollFrame = requestAnimationFrame(() => {
+
+                    state.scrollFrame = null;
+
+                    if (!state.isMoving) {
+                        updateActive(page);
+                    }
 
                 });
 
             });
 
+        characters.forEach((character,
+            index) => {
 
-            setTimeout(() => {
+            character.addEventListener("click",
+                () => {
 
-                state.isMoving =
-                false;
+                    if (index !== state.currentIndex) {
 
-            }, smooth ? 350: 0);
-        }
-        function updateActive(page) {
-            if (!page || !page.classList.contains("active")) return;
-            if (!page) return;
-
-            const container = getCharacterContainer(page);
-            const characters = getCharacters(page);
-            const state = getCharacterState(page);
-
-            if (!container || !characters.length) return;
-
-            if (state.isMoving) return;
-
-            const containerRect = container.getBoundingClientRect();
-
-            const center =
-            containerRect.left + container.clientWidth / 2;
-
-            let closest = null;
-            let distance = Infinity;
-
-            characters.forEach(character => {
-                const rect = character.getBoundingClientRect();
-
-                const characterCenter =
-                rect.left + rect.width / 2;
-
-                const difference = Math.abs(center - characterCenter);
-
-                if (difference < distance) {
-                    distance = difference;
-                    closest = character;
-                }
-            });
-
-            if (!closest) return;
-
-            const current = container.querySelector(".character.active");
-
-            if (current === closest) return;
-
-            if (current) {
-                current.classList.remove("active");
-            }
-
-            closest.classList.add("active");
-
-            playClick();
-            updateInfo(closest);
-
-            state.currentIndex = Array.from(characters).indexOf(closest);
-            saveLastCharacter(page, state.currentIndex);
-        }
-
-        function setupCharacterPage(page) {
-
-            if (!page) return;
-
-
-            const container =
-            getCharacterContainer(page);
-
-            const characters =
-            getCharacters(page);
-
-            const state =
-            getCharacterState(page);
-
-
-            if (
-                !container ||
-                !characters.length
-            ) {
-                return;
-            }
-
-
-
-            container.addEventListener(
-                "wheel",
-                function (e) {
-
-                    if (
-                        !page.classList.contains(
-                            "active"
-                        )
-                    ) {
-                        return;
-                    }
-
-
-                    if (
-                        Math.abs(e.deltaY) <=
-                        Math.abs(e.deltaX)
-                    ) {
-                        return;
-                    }
-
-
-                    e.preventDefault();
-
-
-                    if (state.wheelBusy) {
-                        return;
-                    }
-
-
-                    state.wheelBusy =
-                    true;
-
-
-                    if (e.deltaY > 0) {
-
-                        if (
-                            state.currentIndex <
-                            characters.length - 1
-                        ) {
-
-                            centerCharacter(
-                                state.currentIndex + 1,
-                                true,
-                                page
-                            );
-
-                        }
+                        centerCharacter(index, true, page);
 
                     } else {
 
-                        if (
-                            state.currentIndex > 0
-                        ) {
-
-                            centerCharacter(
-                                state.currentIndex - 1,
-                                true,
-                                page
-                            );
-
-                        }
+                        pilihKarakter(character);
 
                     }
-
-
-                    setTimeout(() => {
-
-                        state.wheelBusy = false;
-
-                    }, 350);
-
-                },
-                {
-                    passive: false
-                }
-            );
-
-
-
-            container.addEventListener("scroll",
-                () => {
-
-                    if (state.isMoving || state.scrollFrame !== null) {
-                        return;
-                    }
-
-                    state.scrollFrame = requestAnimationFrame(() => {
-
-                        state.scrollFrame = null;
-
-                        if (!state.isMoving) {
-                            updateActive(page);
-                        }
-
-                    });
 
                 });
 
-            characters.forEach((character,
-                index) => {
-
-                character.addEventListener("click",
-                    () => {
-
-                        if (index !== state.currentIndex) {
-
-                            centerCharacter(index, true, page);
-
-                        } else {
-
-                            pilihKarakter(character);
-
-                        }
-
-                    });
-
-            });
-
-        }
-
-        document
-        .querySelectorAll(
-            ".character-page"
-        )
-        .forEach(page => {
-
-            setupCharacterPage(
-                page
-            );
-
         });
 
+    }
 
-        function pilihKarakter(character = null) {
-            playClick();
+    document
+    .querySelectorAll(
+        ".character-page"
+    )
+    .forEach(page => {
 
-            const page =
-            getCharacterPage();
+        setupCharacterPage(
+            page
+        );
 
-            if (!page) return;
+    });
 
-            const container =
-            page.querySelector(
-                ".character-container"
-            );
 
-            const active =
-            character ||
-            container.querySelector(
-                ".character.active"
-            );
+    function pilihKarakter(character = null) {
+        playClick();
 
-            if (!active) return;
+        const page =
+        getCharacterPage();
+
+        if (!page) return;
+
+        const container =
+        page.querySelector(
+            ".character-container"
+        );
+
+        const active =
+        character ||
+        container.querySelector(
+            ".character.active"
+        );
+
+        if (!active) return;
+        const state = getCharacterState(page);
+        state.openingStory = true;
+
+        document.getElementById(
+            "storyName"
+        ).textContent =
+        active.dataset.name;
+
+        document.getElementById(
+            "storyRole"
+        ).textContent =
+        active.dataset.role;
+
+        const storyText = document.getElementById("storyText");
+        const cerita = active.dataset.story || "Belum ada sejarah karakter.";
+
+        storyText.innerHTML = cerita
+        .replace(/\n/g, "<br>")
+        .replace(/\{(timer\d+)\}/g, (match, nama) => {
+            return daftarTimer[nama]
+            ? `<span data-timer="${nama}"></span>`: match;
+        });
+
+        jalankanTimer();
+
+        const buttonArea = document.getElementById("storyInstagram");
+
+        let buttons = [];
+
+        try {
+            buttons = JSON.parse(active.dataset.buttons || "[]");
+        } catch (error) {
+            buttons = [];
+        }
+
+        buttonArea.innerHTML = "";
+
+        buttons.forEach(item => {
+            const button = document.createElement("button");
+
+            button.className = "story-instagram-button";
+            button.textContent = item.name;
+
+            if (item.name === "WA") {
+                button.setAttribute(
+                    "onclick",
+                    `window.location.href='${item.link}'`
+                );
+            } else {
+                button.onclick = () => {
+                    window.location.href = item.link;
+                };
+            }
+
+            buttonArea.appendChild(button);
+        });
+
+        buttonArea.style.display = buttons.length ? "flex": "none";
+        document.getElementById("storyOverlay").style.display = "flex";
+    }
+    function tutupSejarah() {
+        const story = document.getElementById("storyOverlay");
+
+        story.style.animation = "storyFadeOut 0.4s ease";
+
+        const page = getCharacterPage();
+
+        if (page) {
             const state = getCharacterState(page);
-            state.openingStory = true;
+            state.openingStory = false;
+        }
 
-            document.getElementById(
-                "storyName"
-            ).textContent =
-            active.dataset.name;
+        setTimeout(() => {
+            story.style.display = "none";
+            story.style.animation = "storyFade 0.4s ease";
+        }, 400);
+    }
+    document.getElementById("storyOverlay").addEventListener("click", function (e) {
+        if (e.target === this) {
+            tutupSejarah();
+        }
+    });
 
-            document.getElementById(
-                "storyRole"
-            ).textContent =
-            active.dataset.role;
+    const loadingAnimation = null;
 
-            const storyText = document.getElementById("storyText");
-            const cerita = active.dataset.story || "Belum ada sejarah karakter.";
 
-            storyText.innerHTML = cerita
-            .replace(/\n/g, "<br>")
-            .replace(/\{(timer\d+)\}/g, (match, nama) => {
-                return daftarTimer[nama]
-                ? `<span data-timer="${nama}"></span>`: match;
-            });
 
-            jalankanTimer();
+    // PRELOAD SELURUH GAMBAR
+    async function preloadSemuaGambar() {
 
-            const buttonArea = document.getElementById("storyInstagram");
+        const daftarGambar = new Set();
 
-            let buttons = [];
+        // 1. Ambil seluruh gambar HTML
+        document.querySelectorAll("img[src]").forEach(img => {
+            daftarGambar.add(img.src);
+        });
 
-            try {
-                buttons = JSON.parse(active.dataset.buttons || "[]");
-            } catch (error) {
-                buttons = [];
-            }
+        // 2. Ambil gambar background CSS
+        document.querySelectorAll("*").forEach(element => {
+            const bg = getComputedStyle(element).backgroundImage;
 
-            buttonArea.innerHTML = "";
+            if (bg && bg !== "none") {
+                const regex = /url\(["']?(.*?)["']?\)/g;
+                let hasil;
 
-            buttons.forEach(item => {
-                const button = document.createElement("button");
-
-                button.className = "story-instagram-button";
-                button.textContent = item.name;
-
-                if (item.name === "WA") {
-                    button.setAttribute(
-                        "onclick",
-                        `window.location.href='${item.link}'`
+                while ((hasil = regex.exec(bg)) !== null) {
+                    daftarGambar.add(
+                        new URL(hasil[1], document.baseURI).href
                     );
-                } else {
-                    button.onclick = () => {
-                        window.location.href = item.link;
-                    };
                 }
-
-                buttonArea.appendChild(button);
-            });
-
-            buttonArea.style.display = buttons.length ? "flex": "none";
-            document.getElementById("storyOverlay").style.display = "flex";
-        }
-        function tutupSejarah() {
-            const story = document.getElementById("storyOverlay");
-
-            story.style.animation = "storyFadeOut 0.4s ease";
-
-            const page = getCharacterPage();
-
-            if (page) {
-                const state = getCharacterState(page);
-                state.openingStory = false;
-            }
-
-            setTimeout(() => {
-                story.style.display = "none";
-                story.style.animation = "storyFade 0.4s ease";
-            }, 400);
-        }
-        document.getElementById("storyOverlay").addEventListener("click", function (e) {
-            if (e.target === this) {
-                tutupSejarah();
             }
         });
 
-        const loadingAnimation = null;
-
-
-
-        // PRELOAD SELURUH GAMBAR
-        async function preloadSemuaGambar() {
-
-            const daftarGambar = new Set();
-
-            // 1. Ambil seluruh gambar HTML
-            document.querySelectorAll("img[src]").forEach(img => {
-                daftarGambar.add(img.src);
-            });
-
-            // 2. Ambil gambar background CSS
-            document.querySelectorAll("*").forEach(element => {
-                const bg = getComputedStyle(element).backgroundImage;
-
-                if (bg && bg !== "none") {
-                    const regex = /url\(["']?(.*?)["']?\)/g;
-                    let hasil;
-
-                    while ((hasil = regex.exec(bg)) !== null) {
+        // 3. Ambil gambar dari seluruh data prestasi dan store
+        [dataPrestasi, dataPrestasi2, dataPrestasi3].forEach(data => {
+            Object.values(data).forEach(items => {
+                items.forEach(item => {
+                    if (item.foto) {
                         daftarGambar.add(
-                            new URL(hasil[1], document.baseURI).href
+                            new URL(item.foto, document.baseURI).href
                         );
                     }
-                }
-            });
-
-            // 3. Ambil gambar dari seluruh data prestasi dan store
-            [dataPrestasi, dataPrestasi2, dataPrestasi3].forEach(data => {
-                Object.values(data).forEach(items => {
-                    items.forEach(item => {
-                        if (item.foto) {
-                            daftarGambar.add(
-                                new URL(item.foto, document.baseURI).href
-                            );
-                        }
-                    });
                 });
             });
+        });
 
-            // 4. Tunggu seluruh gambar selesai dimuat dan decode
-            await Promise.all(
-                [...daftarGambar].map(src => {
-                    return new Promise(resolve => {
+        // 4. Tunggu seluruh gambar selesai dimuat dan decode
+        await Promise.all(
+            [...daftarGambar].map(src => {
+                return new Promise(resolve => {
 
-                        const img = new Image();
+                    const img = new Image();
 
-                        const selesai = async () => {
-                            if (img.decode && img.naturalWidth > 0) {
-                                await img.decode().catch(() => {});
-                            }
-                            resolve();
-                        };
-
-                        img.onload = selesai;
-                        img.onerror = resolve;
-                        img.src = src;
-
-                        if (img.complete) {
-                            selesai();
+                    const selesai = async () => {
+                        if (img.decode && img.naturalWidth > 0) {
+                            await img.decode().catch(() => {});
                         }
-                    });
-                })
-            );
-        }
+                        resolve();
+                    };
+
+                    img.onload = selesai;
+                    img.onerror = resolve;
+                    img.src = src;
+
+                    if (img.complete) {
+                        selesai();
+                    }
+                });
+            })
+        );
+    }
 
 
-        // TUNGGU SEMUA GAMBAR SEBELUM LOADER HILANG
-        window.addEventListener("load", async () => {
+    // TUNGGU SEMUA GAMBAR SEBELUM LOADER HILANG
+    window.addEventListener("load", async () => {
 
-            await preloadSemuaGambar();
+        await preloadSemuaGambar();
 
-            setTimeout(() => {
-                document.getElementById("loader").classList.add("hide");
-            }, 300);
+        setTimeout(() => {
+            document.getElementById("loader").classList.add("hide");
+        }, 300);
 
+    });
+
+
+    const clickSource = document.getElementById("clickSound");
+
+    if (clickSource) {
+        clickSource.volume = 0.7;
+        clickSource.load();
+
+        clickSource.addEventListener("error", () => {
+            console.error("Suara tombol gagal dimuat:", clickSource.currentSrc);
         });
+    }
+
+    let lastCharacters = {};
+
+    function saveLastCharacter(page, index) {
+        lastCharacters[page.id] = index;
+    }
 
 
-        const clickSource = document.getElementById("clickSound");
-
-        if (clickSource) {
-            clickSource.volume = 0.7;
-            clickSource.load();
-
-            clickSource.addEventListener("error", () => {
-                console.error("Suara tombol gagal dimuat:", clickSource.currentSrc);
-            });
+    function getLastCharacter(page) {
+        if (lastCharacters[page.id] !== undefined) {
+            return lastCharacters[page.id];
         }
 
-        let lastCharacters = {};
-
-        function saveLastCharacter(page, index) {
-            lastCharacters[page.id] = index;
+        if (
+            page.id === "karakter2" ||
+            page.id === "karakter3"
+        ) {
+            const characters = getCharacters(page);
+            return Math.floor(characters.length / 2);
         }
 
+        return 0;
+    }
 
-        function getLastCharacter(page) {
-            if (lastCharacters[page.id] !== undefined) {
-                return lastCharacters[page.id];
-            }
+    function playClick() {
+        if (!clickSource) return;
 
-            if (
-                page.id === "karakter2" ||
-                page.id === "karakter3"
-            ) {
-                const characters = getCharacters(page);
-                return Math.floor(characters.length / 2);
-            }
+        clickSource.pause();
+        clickSource.currentTime = 0;
 
-            return 0;
-        }
-
-        function playClick() {
-            if (!clickSource) return;
-
-            clickSource.pause();
-            clickSource.currentTime = 0;
-
-            clickSource.play().catch(error => {
-                console.error("Suara tombol gagal diputar:", error);
-            });
-        }
-
-        document.querySelectorAll("button").forEach(button => {
-            button.addEventListener("click", playClick);
+        clickSource.play().catch(error => {
+            console.error("Suara tombol gagal diputar:", error);
         });
+    }
 
-    </script>
+    document.querySelectorAll("button").forEach(button => {
+        button.addEventListener("click", playClick);
+    });
+
+</script>
 
 </body>
 </html>
